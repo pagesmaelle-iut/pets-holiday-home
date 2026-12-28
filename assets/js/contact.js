@@ -22,42 +22,42 @@
 
   var T = {
     fr: {
-      missing: "Merci de remplir les champs obligatoires.",
+      missing: "Merci de remplir tous les champs marqués d'un astérisque.",
       email: "L'adresse e-mail ne semble pas valide.",
       dates: "La date de fin doit être après la date de début.",
       photo: "La photo dépasse 5 Mo. Merci d'en choisir une plus légère.",
       sending: "Envoi en cours…",
       sent: "Merci ! Votre demande a bien été envoyée. Je vous réponds très vite.",
       sentPhoto: "Merci ! Votre demande a bien été envoyée. La photo n'a pas pu être jointe : vous pourrez me l'envoyer par e-mail quand je vous répondrai.",
-      failed: "L'envoi n'a pas fonctionné. Vous pouvez me joindre par téléphone ou par e-mail.",
+      failed: "L'envoi n'a pas fonctionné. Merci de réessayer dans quelques minutes.",
       mail: "Votre messagerie s'ouvre avec la demande déjà rédigée. Il ne reste qu'à l'envoyer.",
       mailPhoto: "Votre messagerie s'ouvre avec la demande déjà rédigée. Pensez à y joindre la photo de votre animal avant d'envoyer.",
       subject: "Demande de garde",
-      labels: ["Nom", "Téléphone", "E-mail", "Animal", "Espèce", "Race", "Nombre d'animaux", "Formule", "Du", "Au"]
+      labels: ["Nom", "Téléphone", "E-mail", "Animal", "Espèce", "Race", "Nombre d'animaux", "Service", "Du", "Au"]
     },
     en: {
-      missing: "Please fill in the required fields.",
+      missing: "Please fill in all fields marked with an asterisk.",
       email: "The email address does not look valid.",
       dates: "The end date must be after the start date.",
       photo: "The photo is larger than 5 MB. Please choose a smaller one.",
       sending: "Sending…",
       sent: "Thank you! Your request has been sent. I will reply very soon.",
       sentPhoto: "Thank you! Your request has been sent. The photo could not be attached: you can email it to me when I reply.",
-      failed: "Sending did not work. You can reach me by phone or by email.",
+      failed: "Sending did not work. Please try again in a few minutes.",
       mail: "Your email app is opening with the request already written. You only need to send it.",
       mailPhoto: "Your email app is opening with the request already written. Remember to attach your pet's photo before sending.",
       subject: "Pet sitting request",
       labels: ["Name", "Phone", "Email", "Pet", "Species", "Breed", "Number of pets", "Service", "From", "To"]
     },
     es: {
-      missing: "Por favor, rellene los campos obligatorios.",
+      missing: "Por favor, rellene todos los campos marcados con un asterisco.",
       email: "El correo electrónico no parece válido.",
       dates: "La fecha de fin debe ser posterior a la fecha de inicio.",
       photo: "La foto supera los 5 MB. Por favor, elija una más ligera.",
       sending: "Enviando…",
       sent: "¡Gracias! Su solicitud se ha enviado correctamente. Le responderé muy pronto.",
       sentPhoto: "¡Gracias! Su solicitud se ha enviado. No se ha podido adjuntar la foto: podrá enviármela por correo cuando le responda.",
-      failed: "El envío no ha funcionado. Puede contactarme por teléfono o por correo electrónico.",
+      failed: "El envío no ha funcionado. Por favor, inténtelo de nuevo en unos minutos.",
       mail: "Se abre su aplicación de correo con la solicitud ya redactada. Solo queda enviarla.",
       mailPhoto: "Se abre su aplicación de correo con la solicitud ya redactada. Recuerde adjuntar la foto de su animal antes de enviarla.",
       subject: "Solicitud de cuidado",
@@ -81,7 +81,7 @@
     status.textContent = text;
   }
 
-  /* Formule présélectionnée depuis la page Services (contact.html?service=visites) */
+  /* Service présélectionné depuis la page Services (contact.html?service=visites) */
   var wanted = new URLSearchParams(window.location.search).get("service");
   if (wanted) {
     Array.prototype.forEach.call(service.options, function (opt) {
@@ -128,10 +128,13 @@
     var d = new FormData(form);
     var txt = t();
 
-    if (!String(d.get("nom")).trim() || !String(d.get("email")).trim() || !d.get("du") || !d.get("au")) {
+    var missing = null;
+    Array.prototype.forEach.call(form.querySelectorAll("[required]"), function (el) {
+      if (!missing && !String(el.value).trim()) missing = el;
+    });
+    if (missing) {
       say("error", txt.missing);
-      var firstEmpty = form.querySelector("[required]:invalid");
-      if (firstEmpty) firstEmpty.focus();
+      missing.focus();
       return;
     }
     if (!document.getElementById("f-email").checkValidity()) { say("error", txt.email); return; }
@@ -152,7 +155,7 @@
       out.append("Espèce", d.get("espece"));
       out.append("Race", d.get("race"));
       out.append("Nombre d'animaux", d.get("nombre"));
-      out.append("Formule", d.get("formule"));
+      out.append("Service", d.get("service"));
       out.append("Du", frDate(d.get("du")));
       out.append("Au", frDate(d.get("au")));
       out.append("Message", String(d.get("message") || "").trim());
@@ -175,7 +178,7 @@
     }
 
     var values = [d.get("nom"), d.get("telephone"), d.get("email"), d.get("animal"), d.get("espece"),
-                  d.get("race"), d.get("nombre"), d.get("formule"), frDate(d.get("du")), frDate(d.get("au"))];
+                  d.get("race"), d.get("nombre"), d.get("service"), frDate(d.get("du")), frDate(d.get("au"))];
     var lines = [];
     values.forEach(function (v, i) { if (v) lines.push(txt.labels[i] + " : " + v); });
     var message = String(d.get("message") || "").trim();

@@ -137,7 +137,7 @@ window.PHH_EN = {
 
   /* ---------- Contact ---------- */
   "meta.contact.title": "Contact · Pets Holiday Home",
-  "meta.contact.desc": "Contact Valérie, pet sitter in Le Thor: booking request form, phone and email.",
+  "meta.contact.desc": "Contact Valérie, pet sitter in Le Thor, with the booking request form.",
   "contact.eyebrow": "Contact",
   "contact.h1": "Let's talk about <em>your companion</em>",
   "contact.lead": "Get in touch for a first visit, so we can all meet and book your dates.",
@@ -147,7 +147,7 @@ window.PHH_EN = {
   "contact.address": "Address",
   "contact.address.value": "[Postal address to be confirmed]",
   "form.you": "You",
-  "form.name": "Your name",
+  "form.name": "Full name",
   "form.phone": "Phone",
   "form.email": "Email address",
   "form.pet": "Your pet",
@@ -170,5 +170,10 @@ window.PHH_EN = {
   "form.message": "Your message",
   "form.message.ph": "Temperament, habits, diet, special care…",
   "form.send": "Send my request",
-  "form.required": "Required fields"
+  "form.required": "Required fields",
+  "form.service.1": "Boarding at my home",
+  "form.service.2": "Visit to your home",
+  "form.service.3": "Walk",
+  "form.notice": "Sending this form does not book your dates or the chosen service: your request is only confirmed once Valérie has approved it.",
+  "svc.news": "Updates in photos and videos"
 };

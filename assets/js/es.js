@@ -106,7 +106,7 @@ window.PHH_ES = {
 
   /* ---------- Contacto ---------- */
   "meta.contact.title": "Contacto · Pets Holiday Home",
-  "meta.contact.desc": "Contacte con Valérie, cuidadora de mascotas en Le Thor: formulario de solicitud, teléfono y correo electrónico.",
+  "meta.contact.desc": "Contacte con Valérie, cuidadora de mascotas en Le Thor, con el formulario de solicitud.",
   "contact.eyebrow": "Contacto",
   "contact.h1": "Hablemos de <em>su compañero</em>",
   "contact.lead": "Escríbame para una primera visita, así nos conocemos todos y reservamos sus fechas.",
@@ -116,7 +116,7 @@ window.PHH_ES = {
   "band.phone": "Teléfono",
   "band.email": "Correo electrónico",
   "form.you": "Usted",
-  "form.name": "Su nombre",
+  "form.name": "Nombre y apellidos",
   "form.phone": "Teléfono",
   "form.email": "Correo electrónico",
   "form.pet": "Su animal",
@@ -139,5 +139,10 @@ window.PHH_ES = {
   "form.message": "Su mensaje",
   "form.message.ph": "Carácter, costumbres, alimentación, cuidados especiales…",
   "form.send": "Enviar mi solicitud",
-  "form.required": "Campos obligatorios"
+  "form.required": "Campos obligatorios",
+  "form.service.1": "Alojamiento en mi casa",
+  "form.service.2": "Visita a su domicilio",
+  "form.service.3": "Paseo",
+  "form.notice": "Enviar este formulario no reserva sus fechas ni el servicio elegido: su solicitud solo queda confirmada cuando Valérie la haya validado.",
+  "svc.news": "Noticias con fotos y vídeos"
 };

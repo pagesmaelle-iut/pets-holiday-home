@@ -926,3 +926,30 @@ p { margin: 0; }
 
 /* Précision sous un tableau de tarifs */
 .tarif-note { font-size: 0.9rem; font-weight: 700; color: var(--accent, var(--bark)); margin-top: -4px; }
+
+/* ---------- Contact : formulaire seul, centré ---------- */
+.contact-layout--single { grid-template-columns: minmax(0, 780px); justify-content: center; }
+.form-notice {
+  grid-column: 1 / -1;
+  padding: 14px 18px;
+  background: var(--paper);
+  border-left: 4px solid var(--honey);
+  border-radius: 10px;
+  font-size: 0.95rem;
+  color: var(--ink);
+}
+
+/* ---------- Services : ligne sous les trois formules ---------- */
+.svc-news {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-top: clamp(28px, 4vw, 44px);
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: clamp(1.15rem, 2.400vw, 1.5rem);
+  color: var(--honey);
+  text-align: center;
+}
+.svc-news svg { width: 28px; height: 28px; flex-shrink: 0; }

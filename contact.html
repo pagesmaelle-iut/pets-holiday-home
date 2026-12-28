@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title data-i18n="meta.contact.title">Contact · Pets Holiday Home</title>
-  <meta name="description" data-i18n-content="meta.contact.desc" content="Contactez Valérie, pet sitter au Thor : formulaire de demande de garde, téléphone et e-mail.">
+  <meta name="description" data-i18n-content="meta.contact.desc" content="Contactez Valérie, pet sitter au Thor, avec le formulaire de demande de garde.">
   <link rel="icon" type="image/png" href="assets/img/favicon.png">
   <link rel="stylesheet" href="assets/css/style.css">
 </head>
@@ -46,24 +46,24 @@
         <div class="stack">
           <span class="eyebrow" data-i18n="contact.eyebrow">Contact</span>
           <h1 data-i18n="contact.h1">Parlons de <em>votre compagnon</em></h1>
-          <p class="lead" data-i18n="contact.lead">Contactez-moi pour une première visite, afin de faire tous connaissance et de bloquer vos dates.</p>
+          <p class="lead" data-i18n="contact.lead">Contactez-moi pour une première visite, afin de faire tous connaissance et bloquer vos dates.</p>
         </div>
       </div>
     </section>
 
     <section class="section">
-      <div class="wrap contact-layout">
+      <div class="wrap contact-layout contact-layout--single">
 
         <form class="form" id="contact-form" novalidate>
           <fieldset>
             <legend data-i18n="form.you">Vous</legend>
             <div class="field">
-              <label for="f-name"><span data-i18n="form.name">Votre nom</span> <span class="required">*</span></label>
+              <label for="f-name"><span data-i18n="form.name">Nom Prénom</span> <span class="required">*</span></label>
               <input id="f-name" name="nom" type="text" autocomplete="name" required>
             </div>
             <div class="field">
-              <label for="f-phone" data-i18n="form.phone">Téléphone</label>
-              <input id="f-phone" name="telephone" type="tel" autocomplete="tel" inputmode="tel">
+              <label for="f-phone"><span data-i18n="form.phone">Téléphone</span> <span class="required">*</span></label>
+              <input id="f-phone" name="telephone" type="tel" autocomplete="tel" inputmode="tel" required>
             </div>
             <div class="field field--full">
               <label for="f-email"><span data-i18n="form.email">Adresse e-mail</span> <span class="required">*</span></label>
@@ -74,12 +74,12 @@
           <fieldset>
             <legend data-i18n="form.pet">Votre animal</legend>
             <div class="field">
-              <label for="f-petname" data-i18n="form.petname">Son prénom</label>
-              <input id="f-petname" name="animal" type="text">
+              <label for="f-petname"><span data-i18n="form.petname">Son prénom</span> <span class="required">*</span></label>
+              <input id="f-petname" name="animal" type="text" required>
             </div>
             <div class="field">
-              <label for="f-species" data-i18n="form.species">Espèce</label>
-              <select id="f-species" name="espece">
+              <label for="f-species"><span data-i18n="form.species">Espèce</span> <span class="required">*</span></label>
+              <select id="f-species" name="espece" required>
                 <option value="Chien" data-i18n="form.species.dog">Chien</option>
                 <option value="Chat" data-i18n="form.species.cat">Chat</option>
                 <option value="Rongeur ou lapin" data-i18n="form.species.rodent">Rongeur ou lapin</option>
@@ -88,13 +88,13 @@
               </select>
             </div>
             <div class="field">
-              <label for="f-breed" data-i18n="form.breed">Race</label>
-              <input id="f-breed" name="race" type="text">
+              <label for="f-breed"><span data-i18n="form.breed">Race</span> <span class="required">*</span></label>
+              <input id="f-breed" name="race" type="text" required>
               <span class="hint" data-i18n="form.breed.hint">Les chiens de catégorie I et II ne sont pas acceptés.</span>
             </div>
             <div class="field">
-              <label for="f-count" data-i18n="form.count">Nombre d'animaux</label>
-              <input id="f-count" name="nombre" type="number" min="1" max="10" value="1" inputmode="numeric">
+              <label for="f-count"><span data-i18n="form.count">Nombre d'animaux</span> <span class="required">*</span></label>
+              <input id="f-count" name="nombre" type="number" min="1" max="10" value="1" inputmode="numeric" required>
             </div>
             <div class="field field--full">
               <label for="f-photo" data-i18n="form.photo">Une photo de votre animal</label>
@@ -107,11 +107,11 @@
           <fieldset>
             <legend data-i18n="form.request">Votre demande</legend>
             <div class="field field--full">
-              <label for="f-service" data-i18n="form.service">Formule souhaitée</label>
-              <select id="f-service" name="formule">
-                <option value="Garde à mon domicile" data-slug="gardes" data-i18n="services.1.title">Gardes à mon domicile</option>
-                <option value="Visites à votre domicile" data-slug="visites" data-i18n="services.2.title">Visites à votre domicile</option>
-                <option value="Promenades" data-slug="promenades" data-i18n="services.3.title">Promenades</option>
+              <label for="f-service"><span data-i18n="form.service">Service souhaité</span> <span class="required">*</span></label>
+              <select id="f-service" name="service" required>
+                <option value="Garde à mon domicile" data-slug="gardes" data-i18n="form.service.1">Garde à mon domicile</option>
+                <option value="Visite à votre domicile" data-slug="visites" data-i18n="form.service.2">Visite à votre domicile</option>
+                <option value="Promenade" data-slug="promenades" data-i18n="form.service.3">Promenade</option>
               </select>
             </div>
             <div class="field">
@@ -123,53 +123,23 @@
               <input id="f-to" name="au" type="date" required>
             </div>
             <div class="field field--full">
-              <label for="f-message" data-i18n="form.message">Votre message</label>
-              <textarea id="f-message" name="message" placeholder="Caractère, habitudes, alimentation, soins particuliers…" data-i18n-placeholder="form.message.ph"></textarea>
+              <label for="f-message"><span data-i18n="form.message">Votre message</span> <span class="required">*</span></label>
+              <textarea id="f-message" name="message" placeholder="Caractère, habitudes, alimentation, soins particuliers…" data-i18n-placeholder="form.message.ph" required></textarea>
             </div>
           </fieldset>
 
-          <!-- Champ piège invisible : seuls les robots le cochent -->
+          <!-- Champ piège invisible : seuls les robots le cochent -->
           <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" hidden>
 
           <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+
+          <p class="form-notice" data-i18n="form.notice">Envoyer ce formulaire ne réserve pas vos dates ni le service choisi : votre demande n'est confirmée qu'après validation de Valérie.</p>
 
           <div class="form-actions">
             <button class="btn btn--primary" type="submit" data-i18n="form.send">Envoyer ma demande</button>
             <span class="hint"><span class="required">*</span> <span data-i18n="form.required">Champs obligatoires</span></span>
           </div>
         </form>
-
-        <aside class="contact-aside">
-          <div class="contact-card">
-            <h2 data-i18n="contact.direct">Me joindre directement</h2>
-            <ul class="coords">
-              <li>
-                <div>
-                  <small data-i18n="band.phone">Téléphone</small>
-                  <a href="tel:+33613450171">06 13 45 01 71</a>
-                </div>
-                <button class="copy" type="button" data-copy="06 13 45 01 71">Copier</button>
-              </li>
-              <li>
-                <div>
-                  <small data-i18n="band.email">E-mail</small>
-                  <a href="mailto:valerielethor@laposte.net" style="font-size:1.05rem">valerielethor@laposte.net</a>
-                </div>
-                <button class="copy" type="button" data-copy="valerielethor@laposte.net">Copier</button>
-              </li>
-              <li>
-                <div>
-                  <small data-i18n="contact.area">Secteur</small>
-                  <span class="value" data-i18n="contact.area.value">Le Thor et ses alentours (Vaucluse)</span>
-                </div>
-                <div class="map-links">
-                  <a class="copy" href="https://www.google.com/maps/search/?api=1&amp;query=Le+Thor+84250" target="_blank" rel="noopener">Google Maps</a>
-                  <a class="copy" href="https://waze.com/ul?q=Le%20Thor%2084250" target="_blank" rel="noopener">Waze</a>
-                </div>
-              </li>
-            </ul>
-          </div>
-        </aside>
 
       </div>
     </section>
