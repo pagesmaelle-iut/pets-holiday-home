@@ -117,6 +117,28 @@
     });
   });
 
+  /* ----- Galerie photos : un clic ouvre la photo en grand ----- */
+  var gallery = document.querySelector("[data-lightbox]");
+  if (gallery && typeof HTMLDialogElement !== "undefined") {
+    var box = document.createElement("dialog");
+    box.className = "lightbox";
+    box.innerHTML = '<button type="button" aria-label="Fermer / Close">×</button><img alt="">';
+    document.body.appendChild(box);
+    var big = box.querySelector("img");
+    gallery.addEventListener("click", function (e) {
+      var link = e.target.closest("a");
+      if (!link) return;
+      e.preventDefault();
+      var thumb = link.querySelector("img");
+      big.src = link.href;
+      big.alt = thumb ? thumb.alt : "";
+      box.showModal();
+    });
+    box.addEventListener("click", function (e) {
+      if (e.target !== big) box.close();
+    });
+  }
+
   /* ----- Année du pied de page ----- */
   document.querySelectorAll("[data-year]").forEach(function (el) {
     el.textContent = String(new Date().getFullYear());

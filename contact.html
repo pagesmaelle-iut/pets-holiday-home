@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="meta.contact.title">Contact · Pets Holiday Home</title>
+  <meta name="description" data-i18n-content="meta.contact.desc" content="Contactez Valérie, pet sitter au Thor : formulaire de demande de garde, téléphone et e-mail.">
+  <link rel="icon" type="image/png" href="assets/img/favicon.png">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <!-- ============ EN-TÊTE (identique sur toutes les pages) ============ -->
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html">
+        <img src="assets/img/logo-192.png" alt="" width="52" height="52">
+        <span>Pets Holiday Home</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-controls="nav" aria-expanded="false" aria-label="Ouvrir le menu" data-i18n-aria-label="nav.menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav" id="nav">
+        <ul>
+          <li><a href="index.html" data-i18n="nav.home">Accueil</a></li>
+          <li><a href="services.html" data-i18n="nav.services">Services</a></li>
+          <li><a href="photos.html" data-i18n="nav.photos">Photos</a></li>
+          <li><a href="videos.html" data-i18n="nav.videos">Vidéos</a></li>
+        </ul>
+        <a class="btn btn--primary" href="contact.html" aria-current="page" data-i18n="nav.contact">Contact</a>
+        <div class="lang" role="group" aria-label="Langue / Language">
+          <button type="button" data-lang="fr" aria-pressed="true">FR</button>
+          <button type="button" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="page-hero">
+      <div class="wrap">
+        <div class="stack">
+          <span class="eyebrow" data-i18n="contact.eyebrow">Contact</span>
+          <h1 data-i18n="contact.h1">Parlons de <em>votre compagnon</em></h1>
+          <p class="lead" data-i18n="contact.lead">Contactez-moi pour une première visite, afin de faire tous connaissance et de bloquer vos dates.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap contact-layout">
+
+        <form class="form" id="contact-form" novalidate>
+          <fieldset>
+            <legend data-i18n="form.you">Vous</legend>
+            <div class="field">
+              <label for="f-name"><span data-i18n="form.name">Votre nom</span> <span class="required">*</span></label>
+              <input id="f-name" name="nom" type="text" autocomplete="name" required>
+            </div>
+            <div class="field">
+              <label for="f-phone" data-i18n="form.phone">Téléphone</label>
+              <input id="f-phone" name="telephone" type="tel" autocomplete="tel" inputmode="tel">
+            </div>
+            <div class="field field--full">
+              <label for="f-email"><span data-i18n="form.email">Adresse e-mail</span> <span class="required">*</span></label>
+              <input id="f-email" name="email" type="email" autocomplete="email" required>
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend data-i18n="form.pet">Votre animal</legend>
+            <div class="field">
+              <label for="f-petname" data-i18n="form.petname">Son prénom</label>
+              <input id="f-petname" name="animal" type="text">
+            </div>
+            <div class="field">
+              <label for="f-species" data-i18n="form.species">Espèce</label>
+              <select id="f-species" name="espece">
+                <option value="Chien" data-i18n="form.species.dog">Chien</option>
+                <option value="Chat" data-i18n="form.species.cat">Chat</option>
+                <option value="Rongeur ou lapin" data-i18n="form.species.rodent">Rongeur ou lapin</option>
+                <option value="Oiseau" data-i18n="form.species.bird">Oiseau</option>
+                <option value="Autre" data-i18n="form.species.other">Autre</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="f-breed" data-i18n="form.breed">Race</label>
+              <input id="f-breed" name="race" type="text">
+              <span class="hint" data-i18n="form.breed.hint">Les chiens de catégorie I et II ne sont pas acceptés.</span>
+            </div>
+            <div class="field">
+              <label for="f-count" data-i18n="form.count">Nombre d'animaux</label>
+              <input id="f-count" name="nombre" type="number" min="1" max="10" value="1" inputmode="numeric">
+            </div>
+            <div class="field field--full">
+              <label for="f-photo" data-i18n="form.photo">Une photo de votre animal</label>
+              <input id="f-photo" name="photo" type="file" accept="image/*">
+              <span class="hint" data-i18n="form.photo.hint">Facultatif. Format image, 5 Mo maximum.</span>
+              <div class="photo-preview" id="photo-preview"><img alt="" id="photo-preview-img"><span id="photo-preview-name" class="hint"></span></div>
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend data-i18n="form.request">Votre demande</legend>
+            <div class="field field--full">
+              <label for="f-service" data-i18n="form.service">Formule souhaitée</label>
+              <select id="f-service" name="formule">
+                <option value="Garde à mon domicile" data-slug="gardes" data-i18n="services.1.title">Gardes à mon domicile</option>
+                <option value="Visites à votre domicile" data-slug="visites" data-i18n="services.2.title">Visites à votre domicile</option>
+                <option value="Promenades" data-slug="promenades" data-i18n="services.3.title">Promenades</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="f-from"><span data-i18n="form.from">Du</span> <span class="required">*</span></label>
+              <input id="f-from" name="du" type="date" required>
+            </div>
+            <div class="field">
+              <label for="f-to"><span data-i18n="form.to">Au</span> <span class="required">*</span></label>
+              <input id="f-to" name="au" type="date" required>
+            </div>
+            <div class="field field--full">
+              <label for="f-message"><span data-i18n="form.message">Votre message</span> <span class="required">*</span></label>
+              <textarea id="f-message" name="message" required placeholder="Caractère, habitudes, alimentation, soins particuliers…" data-i18n-placeholder="form.message.ph"></textarea>
+            </div>
+          </fieldset>
+
+          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+
+          <div class="form-actions">
+            <button class="btn btn--primary" type="submit" data-i18n="form.send">Envoyer ma demande</button>
+            <span class="hint"><span class="required">*</span> <span data-i18n="form.required">Champs obligatoires</span></span>
+          </div>
+        </form>
+
+        <aside class="contact-aside">
+          <div class="contact-card">
+            <h2 data-i18n="contact.direct">Me joindre directement</h2>
+            <ul class="coords">
+              <li>
+                <div>
+                  <small data-i18n="band.phone">Téléphone</small>
+                  <a href="tel:+33613450171">06 13 45 01 71</a>
+                </div>
+                <button class="copy" type="button" data-copy="06 13 45 01 71">Copier</button>
+              </li>
+              <li>
+                <div>
+                  <small data-i18n="band.email">E-mail</small>
+                  <a href="mailto:valerielethor@laposte.net" style="font-size:1.05rem">valerielethor@laposte.net</a>
+                </div>
+                <button class="copy" type="button" data-copy="valerielethor@laposte.net">Copier</button>
+              </li>
+              <li>
+                <div>
+                  <small data-i18n="contact.area">Secteur</small>
+                  <span class="value" data-i18n="contact.area.value">Le Thor et ses alentours (Vaucluse)</span>
+                </div>
+              </li>
+              <li>
+                <div>
+                  <small data-i18n="contact.address">Adresse</small>
+                  <span class="value" data-i18n="contact.address.value">[Adresse postale à confirmer]</span>
+                </div>
+              </li>
+            </ul>
+          </div>
+        <ul class="creds" style="grid-template-columns:1fr">
+          <li><span class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2.500 9.500 9.500-4.500 9.500 4.500-9.500 4.500z"/><path d="M6.500 11.500v4.500c1.500 1.500 3.500 2.200 5.500 2.200s4-.7 5.500-2.200v-4.500"/><path d="M21.500 9.500v5"/></svg></span><span><span data-i18n="creds.acaced">Diplômée ACACED</span><small data-i18n="creds.acaced.sub">Professionnelle certifiée</small></span></li>
+          <li><span class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.500" y="6.500" width="17" height="13" rx="2.500"/><path d="M9 6.500V4.500h6v2"/><path d="M12 10v6M9 13h6"/></svg></span><span><span data-i18n="creds.aid">Premiers secours</span><small data-i18n="creds.aid.sub">Canin et félin</small></span></li>
+          <li><span class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5.500" width="16" height="14.500" rx="2"/><path d="M4 10h16M8.500 3.500v4M15.500 3.500v4"/><path d="m9.500 15 1.800 1.800 3.400-3.600"/></svg></span><span><span data-i18n="creds.visit">Première visite</span><small data-i18n="creds.visit.sub">Pour faire connaissance avant la garde</small></span></li>
+          <li><span class="badge badge--no"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.500"/><path d="m6 6 12 12"/></svg></span><span><span data-i18n="creds.cat">Pas de chien catégorisé</span><small data-i18n="creds.cat.sub">Catégories I et II non acceptées</small></span></li>
+        </ul>
+        </aside>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ PIED DE PAGE (identique sur toutes les pages) ============ -->
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img src="assets/img/logo-192.png" alt="" width="84" height="84">
+          <div>
+            <strong>Pets Holiday Home</strong>
+            <span data-i18n="footer.tagline">Des animaux heureux, des maîtres sereins.</span>
+          </div>
+        </div>
+        <div>
+          <h3 data-i18n="footer.pages">Pages</h3>
+          <ul>
+            <li><a href="index.html" data-i18n="nav.home">Accueil</a></li>
+            <li><a href="services.html" data-i18n="nav.services">Services</a></li>
+            <li><a href="photos.html" data-i18n="nav.photos">Photos</a></li>
+            <li><a href="videos.html" data-i18n="nav.videos">Vidéos</a></li>
+            <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 data-i18n="footer.contact">Contact</h3>
+          <ul>
+            <li><a href="tel:+33613450171">06 13 45 01 71</a></li>
+            <li><a href="mailto:valerielethor@laposte.net">valerielethor@laposte.net</a></li>
+            <li data-i18n="footer.area">Le Thor et ses alentours (Vaucluse)</li>
+          </ul>
+        </div>
+      </div>
+      <p class="footer-bottom">© <span data-year>2026</span> Pets Holiday Home. <span data-i18n="footer.rights">Tous droits réservés.</span></p>
+    </div>
+  </footer>
+
+  <script src="assets/js/en.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/contact.js"></script>
+</body>
+</html>
