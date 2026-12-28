@@ -1,16 +1,22 @@
 /* Pets Holiday Home — formulaire de la page Contact.
 
    ENVOI DU FORMULAIRE
-   Un site statique ne peut pas envoyer d'e-mail tout seul. Deux modes :
-   1. FORM_ENDPOINT vide (état actuel) : le bouton ouvre la messagerie du visiteur
-      avec la demande déjà rédigée. La photo doit alors être jointe à la main.
-   2. FORM_ENDPOINT renseigné avec l'adresse d'un service de formulaires :
-      la demande et la photo sont envoyées directement depuis le site. */
+   Un site statique ne peut pas envoyer d'e-mail tout seul : l'envoi passe par
+   le service Web3Forms (https://web3forms.com).
+
+   POUR L'ACTIVER : coller la clé reçue par e-mail entre les guillemets de
+   WEB3FORMS_KEY ci-dessous. Tant que la clé est vide, le bouton ouvre la
+   messagerie du visiteur avec la demande déjà rédigée (solution de secours).
+
+   PHOTO : l'envoi de pièces jointes dépend de l'offre choisie chez Web3Forms.
+   Si elle les accepte, passer SEND_PHOTO à true. */
 
 (function () {
   "use strict";
 
-  var FORM_ENDPOINT = "";
+  var WEB3FORMS_KEY = "";
+  var SEND_PHOTO = false;
+  var FORM_ENDPOINT = "https://api.web3forms.com/submit";
   var MAIL_TO = "valerielethor@laposte.net";
   var MAX_PHOTO = 5 * 1024 * 1024;
 
@@ -22,6 +28,7 @@
       photo: "La photo dépasse 5 Mo. Merci d'en choisir une plus légère.",
       sending: "Envoi en cours…",
       sent: "Merci ! Votre demande a bien été envoyée. Je vous réponds très vite.",
+      sentPhoto: "Merci ! Votre demande a bien été envoyée. La photo n'a pas pu être jointe : vous pourrez me l'envoyer par e-mail quand je vous répondrai.",
       failed: "L'envoi n'a pas fonctionné. Vous pouvez me joindre par téléphone ou par e-mail.",
       mail: "Votre messagerie s'ouvre avec la demande déjà rédigée. Il ne reste qu'à l'envoyer.",
       mailPhoto: "Votre messagerie s'ouvre avec la demande déjà rédigée. Pensez à y joindre la photo de votre animal avant d'envoyer.",
@@ -35,6 +42,7 @@
       photo: "The photo is larger than 5 MB. Please choose a smaller one.",
       sending: "Sending…",
       sent: "Thank you! Your request has been sent. I will reply very soon.",
+      sentPhoto: "Thank you! Your request has been sent. The photo could not be attached: you can email it to me when I reply.",
       failed: "Sending did not work. You can reach me by phone or by email.",
       mail: "Your email app is opening with the request already written. You only need to send it.",
       mailPhoto: "Your email app is opening with the request already written. Remember to attach your pet's photo before sending.",
@@ -115,16 +123,40 @@
     if (!document.getElementById("f-email").checkValidity()) { say("error", txt.email); return; }
     if (d.get("au") < d.get("du")) { say("error", txt.dates); return; }
 
-    if (FORM_ENDPOINT) {
+    var hasPhoto = photo.files && photo.files.length > 0;
+
+    if (WEB3FORMS_KEY) {
+      if (d.get("botcheck")) return; /* champ piège rempli : c'est un robot */
+      var out = new FormData();
+      out.append("access_key", WEB3FORMS_KEY);
+      out.append("subject", txt.subject + " - " + d.get("nom"));
+      out.append("from_name", "Site Pets Holiday Home");
+      out.append("Nom", d.get("nom"));
+      out.append("email", d.get("email"));
+      out.append("Téléphone", d.get("telephone"));
+      out.append("Animal", d.get("animal"));
+      out.append("Espèce", d.get("espece"));
+      out.append("Race", d.get("race"));
+      out.append("Nombre d'animaux", d.get("nombre"));
+      out.append("Formule", d.get("formule"));
+      out.append("Du", frDate(d.get("du")));
+      out.append("Au", frDate(d.get("au")));
+      out.append("Message", String(d.get("message") || "").trim());
+      if (SEND_PHOTO && hasPhoto) out.append("attachment", photo.files[0]);
+
+      var button = form.querySelector('button[type="submit"]');
+      button.disabled = true;
       say("ok", txt.sending);
-      fetch(FORM_ENDPOINT, { method: "POST", body: d, headers: { Accept: "application/json" } })
-        .then(function (r) {
-          if (!r.ok) throw new Error("HTTP " + r.status);
+      fetch(FORM_ENDPOINT, { method: "POST", body: out, headers: { Accept: "application/json" } })
+        .then(function (r) { return r.json().catch(function () { return { success: r.ok }; }); })
+        .then(function (res) {
+          if (!res.success) throw new Error(res.message || "refus");
           form.reset();
           preview.classList.remove("is-shown");
-          say("ok", txt.sent);
+          say("ok", hasPhoto && !SEND_PHOTO ? txt.sentPhoto : txt.sent);
         })
-        .catch(function () { say("error", txt.failed); });
+        .catch(function () { say("error", txt.failed); })
+        .then(function () { button.disabled = false; });
       return;
     }
 
@@ -135,7 +167,6 @@
     var message = String(d.get("message") || "").trim();
     if (message) lines.push("", message);
 
-    var hasPhoto = photo.files && photo.files.length > 0;
     window.location.href = "mailto:" + MAIL_TO +
       "?subject=" + encodeURIComponent(txt.subject + " - " + d.get("nom")) +
       "&body=" + encodeURIComponent(lines.join("\n"));
