@@ -923,3 +923,6 @@ p { margin: 0; }
 
 /* Trois langues : boutons un peu plus compacts */
 .lang button { padding: 5px 9px; }
+
+/* Précision sous un tableau de tarifs */
+.tarif-note { font-size: 0.9rem; font-weight: 700; color: var(--accent, var(--bark)); margin-top: -4px; }
