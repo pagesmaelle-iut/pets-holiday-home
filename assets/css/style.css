@@ -860,3 +860,33 @@ p { margin: 0; }
 .contact-card .coords li:last-child { border-bottom: 0; }
 .contact-card .coords .value { font-size: 1.1rem; font-family: var(--font-body); }
 .contact-aside { display: flex; flex-direction: column; gap: 24px; }
+
+/* ---------- Bandeau des diplômes (accueil) ---------- */
+.creds-band {
+  padding-block: 34px;
+  background: var(--white);
+  border-block: 1px solid var(--line);
+}
+
+/* ---------- Cartes détaillées de la page Services ---------- */
+.card--full h2 { font-size: 1.5rem; }
+.card--full .card-body { gap: 16px; }
+.card--full .paws { font-size: 0.98rem; gap: 10px; }
+.card--full .tarifs { margin-top: auto; padding: 4px 18px; }
+.card--full .tarifs div { gap: 12px; padding: 10px 0; }
+.card--full .tarifs dt { font-size: 1.45rem; min-width: 2.8em; }
+.card--full .tarifs dd { font-size: 0.92rem; line-height: 1.4; }
+.card--full { scroll-margin-top: 100px; }
+.card--full:hover { transform: none; }
+@media (max-width: 1000px) {
+  .cards:has(.card--full) { grid-template-columns: 1fr; max-width: 560px; }
+}
+
+/* ---------- Liens de carte ---------- */
+.map-links { display: flex; flex-wrap: wrap; gap: 8px; }
+.coords a.copy {
+  font-family: var(--font-body);
+  font-size: 0.85rem;
+  text-decoration: none;
+}
+.coords a.copy:hover { text-decoration: none; }

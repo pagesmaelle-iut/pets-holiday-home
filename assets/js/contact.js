@@ -106,7 +106,7 @@
     var d = new FormData(form);
     var txt = t();
 
-    if (!String(d.get("nom")).trim() || !String(d.get("email")).trim() || !d.get("du") || !d.get("au") || !String(d.get("message")).trim()) {
+    if (!String(d.get("nom")).trim() || !String(d.get("email")).trim() || !d.get("du") || !d.get("au")) {
       say("error", txt.missing);
       var firstEmpty = form.querySelector("[required]:invalid");
       if (firstEmpty) firstEmpty.focus();
@@ -132,7 +132,8 @@
                   d.get("race"), d.get("nombre"), d.get("formule"), frDate(d.get("du")), frDate(d.get("au"))];
     var lines = [];
     values.forEach(function (v, i) { if (v) lines.push(txt.labels[i] + " : " + v); });
-    lines.push("", String(d.get("message")).trim());
+    var message = String(d.get("message") || "").trim();
+    if (message) lines.push("", message);
 
     var hasPhoto = photo.files && photo.files.length > 0;
     window.location.href = "mailto:" + MAIL_TO +

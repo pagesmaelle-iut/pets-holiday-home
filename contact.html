@@ -28,8 +28,8 @@
           <li><a href="services.html" data-i18n="nav.services">Services</a></li>
           <li><a href="photos.html" data-i18n="nav.photos">Photos</a></li>
           <li><a href="videos.html" data-i18n="nav.videos">Vidéos</a></li>
+          <li><a href="contact.html" aria-current="page" data-i18n="nav.contact">Contact</a></li>
         </ul>
-        <a class="btn btn--primary" href="contact.html" aria-current="page" data-i18n="nav.contact">Contact</a>
         <div class="lang" role="group" aria-label="Langue / Language">
           <button type="button" data-lang="fr" aria-pressed="true">FR</button>
           <button type="button" data-lang="en" aria-pressed="false">EN</button>
@@ -122,8 +122,8 @@
               <input id="f-to" name="au" type="date" required>
             </div>
             <div class="field field--full">
-              <label for="f-message"><span data-i18n="form.message">Votre message</span> <span class="required">*</span></label>
-              <textarea id="f-message" name="message" required placeholder="Caractère, habitudes, alimentation, soins particuliers…" data-i18n-placeholder="form.message.ph"></textarea>
+              <label for="f-message" data-i18n="form.message">Votre message</label>
+              <textarea id="f-message" name="message" placeholder="Caractère, habitudes, alimentation, soins particuliers…" data-i18n-placeholder="form.message.ph"></textarea>
             </div>
           </fieldset>
 
@@ -158,21 +158,13 @@
                   <small data-i18n="contact.area">Secteur</small>
                   <span class="value" data-i18n="contact.area.value">Le Thor et ses alentours (Vaucluse)</span>
                 </div>
-              </li>
-              <li>
-                <div>
-                  <small data-i18n="contact.address">Adresse</small>
-                  <span class="value" data-i18n="contact.address.value">[Adresse postale à confirmer]</span>
+                <div class="map-links">
+                  <a class="copy" href="https://www.google.com/maps/search/?api=1&amp;query=Le+Thor+84250" target="_blank" rel="noopener">Google Maps</a>
+                  <a class="copy" href="https://waze.com/ul?q=Le%20Thor%2084250" target="_blank" rel="noopener">Waze</a>
                 </div>
               </li>
             </ul>
           </div>
-        <ul class="creds" style="grid-template-columns:1fr">
-          <li><span class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2.500 9.500 9.500-4.500 9.500 4.500-9.500 4.500z"/><path d="M6.500 11.500v4.500c1.500 1.500 3.500 2.200 5.500 2.200s4-.7 5.500-2.200v-4.500"/><path d="M21.500 9.500v5"/></svg></span><span><span data-i18n="creds.acaced">Diplômée ACACED</span><small data-i18n="creds.acaced.sub">Professionnelle certifiée</small></span></li>
-          <li><span class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.500" y="6.500" width="17" height="13" rx="2.500"/><path d="M9 6.500V4.500h6v2"/><path d="M12 10v6M9 13h6"/></svg></span><span><span data-i18n="creds.aid">Premiers secours</span><small data-i18n="creds.aid.sub">Canin et félin</small></span></li>
-          <li><span class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5.500" width="16" height="14.500" rx="2"/><path d="M4 10h16M8.500 3.500v4M15.500 3.500v4"/><path d="m9.500 15 1.800 1.800 3.400-3.600"/></svg></span><span><span data-i18n="creds.visit">Première visite</span><small data-i18n="creds.visit.sub">Pour faire connaissance avant la garde</small></span></li>
-          <li><span class="badge badge--no"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.500"/><path d="m6 6 12 12"/></svg></span><span><span data-i18n="creds.cat">Pas de chien catégorisé</span><small data-i18n="creds.cat.sub">Catégories I et II non acceptées</small></span></li>
-        </ul>
         </aside>
 
       </div>
@@ -192,21 +184,11 @@
           </div>
         </div>
         <div>
-          <h3 data-i18n="footer.pages">Pages</h3>
-          <ul>
-            <li><a href="index.html" data-i18n="nav.home">Accueil</a></li>
-            <li><a href="services.html" data-i18n="nav.services">Services</a></li>
-            <li><a href="photos.html" data-i18n="nav.photos">Photos</a></li>
-            <li><a href="videos.html" data-i18n="nav.videos">Vidéos</a></li>
-            <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
-          </ul>
-        </div>
-        <div>
           <h3 data-i18n="footer.contact">Contact</h3>
           <ul>
             <li><a href="tel:+33613450171">06 13 45 01 71</a></li>
             <li><a href="mailto:valerielethor@laposte.net">valerielethor@laposte.net</a></li>
-            <li data-i18n="footer.area">Le Thor et ses alentours (Vaucluse)</li>
+            <li><a href="https://www.google.com/maps/search/?api=1&amp;query=Le+Thor+84250" target="_blank" rel="noopener" data-i18n="footer.area">Le Thor et ses alentours (Vaucluse)</a></li>
           </ul>
         </div>
       </div>
