@@ -22,7 +22,7 @@
 
   var T = {
     fr: {
-      missing: "Merci de remplir tous les champs marqués d'un astérisque.",
+      missing: "Merci d'indiquer une adresse e-mail ou un téléphone, pour que Valérie puisse vous répondre.",
       email: "L'adresse e-mail ne semble pas valide.",
       dates: "La date de fin doit être après la date de début.",
       photo: "La photo dépasse 5 Mo. Merci d'en choisir une plus légère.",
@@ -36,7 +36,7 @@
       labels: ["Nom", "Téléphone", "E-mail", "Animal", "Espèce", "Race", "Nombre d'animaux", "Service", "Du", "Au"]
     },
     en: {
-      missing: "Please fill in all fields marked with an asterisk.",
+      missing: "Please give an email address or a phone number so that Valérie can reply.",
       email: "The email address does not look valid.",
       dates: "The end date must be after the start date.",
       photo: "The photo is larger than 5 MB. Please choose a smaller one.",
@@ -50,7 +50,7 @@
       labels: ["Name", "Phone", "Email", "Pet", "Species", "Breed", "Number of pets", "Service", "From", "To"]
     },
     es: {
-      missing: "Por favor, rellene todos los campos marcados con un asterisco.",
+      missing: "Por favor, indique un correo electrónico o un teléfono para que Valérie pueda responderle.",
       email: "El correo electrónico no parece válido.",
       dates: "La fecha de fin debe ser posterior a la fecha de inicio.",
       photo: "La foto supera los 5 MB. Por favor, elija una más ligera.",
@@ -128,17 +128,14 @@
     var d = new FormData(form);
     var txt = t();
 
-    var missing = null;
-    Array.prototype.forEach.call(form.querySelectorAll("[required]"), function (el) {
-      if (!missing && !String(el.value).trim()) missing = el;
-    });
-    if (missing) {
+    /* Aucun champ n'est obligatoire, mais il faut au moins un moyen de répondre */
+    if (!String(d.get("email")).trim() && !String(d.get("telephone")).trim()) {
       say("error", txt.missing);
-      missing.focus();
+      document.getElementById("f-email").focus();
       return;
     }
     if (!document.getElementById("f-email").checkValidity()) { say("error", txt.email); return; }
-    if (d.get("au") < d.get("du")) { say("error", txt.dates); return; }
+    if (d.get("du") && d.get("au") && d.get("au") < d.get("du")) { say("error", txt.dates); return; }
 
     var hasPhoto = photo.files && photo.files.length > 0;
 
@@ -146,7 +143,7 @@
       if (d.get("botcheck")) return; /* champ piège rempli : c'est un robot */
       var out = new FormData();
       out.append("access_key", WEB3FORMS_KEY);
-      out.append("subject", txt.subject + " - " + d.get("nom"));
+      out.append("subject", txt.subject + (String(d.get("nom")).trim() ? " - " + d.get("nom") : ""));
       out.append("from_name", "Site Pets Holiday Home");
       out.append("Nom", d.get("nom"));
       out.append("email", d.get("email"));
@@ -185,7 +182,7 @@
     if (message) lines.push("", message);
 
     window.location.href = "mailto:" + MAIL_TO +
-      "?subject=" + encodeURIComponent(txt.subject + " - " + d.get("nom")) +
+      "?subject=" + encodeURIComponent(txt.subject + (String(d.get("nom")).trim() ? " - " + d.get("nom") : "")) +
       "&body=" + encodeURIComponent(lines.join("\n"));
     say("ok", hasPhoto ? txt.mailPhoto : txt.mail);
   });

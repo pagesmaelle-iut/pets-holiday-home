@@ -6,7 +6,7 @@
   <title data-i18n="meta.contact.title">Contact · Pets Holiday Home</title>
   <meta name="description" data-i18n-content="meta.contact.desc" content="Contactez Valérie, pet sitter au Thor, avec le formulaire de demande de garde.">
   <link rel="icon" type="image/png" href="assets/img/favicon.png">
-  <link rel="stylesheet" href="assets/css/style.css?v=20261229a">
+  <link rel="stylesheet" href="assets/css/style.css?v=20261229b">
 </head>
 <body>
 
@@ -60,28 +60,28 @@
           <fieldset>
             <legend data-i18n="form.you">Vous</legend>
             <div class="field">
-              <label for="f-name"><span data-i18n="form.name">Nom Prénom</span> <span class="required">*</span></label>
-              <input id="f-name" name="nom" type="text" autocomplete="name" required>
+              <label for="f-name"><span data-i18n="form.name">Nom Prénom</span></label>
+              <input id="f-name" name="nom" type="text" autocomplete="name">
             </div>
             <div class="field">
-              <label for="f-phone"><span data-i18n="form.phone">Téléphone</span> <span class="required">*</span></label>
-              <input id="f-phone" name="telephone" type="tel" autocomplete="tel" inputmode="tel" required>
+              <label for="f-phone"><span data-i18n="form.phone">Téléphone</span></label>
+              <input id="f-phone" name="telephone" type="tel" autocomplete="tel" inputmode="tel">
             </div>
             <div class="field field--full">
-              <label for="f-email"><span data-i18n="form.email">Adresse e-mail</span> <span class="required">*</span></label>
-              <input id="f-email" name="email" type="email" autocomplete="email" required>
+              <label for="f-email"><span data-i18n="form.email">Adresse e-mail</span></label>
+              <input id="f-email" name="email" type="email" autocomplete="email">
             </div>
           </fieldset>
 
           <fieldset>
             <legend data-i18n="form.pet">Votre animal</legend>
             <div class="field">
-              <label for="f-petname"><span data-i18n="form.petname">Son prénom</span> <span class="required">*</span></label>
-              <input id="f-petname" name="animal" type="text" required>
+              <label for="f-petname"><span data-i18n="form.petname">Son prénom</span></label>
+              <input id="f-petname" name="animal" type="text">
             </div>
             <div class="field">
-              <label for="f-species"><span data-i18n="form.species">Espèce</span> <span class="required">*</span></label>
-              <select id="f-species" name="espece" required>
+              <label for="f-species"><span data-i18n="form.species">Espèce</span></label>
+              <select id="f-species" name="espece">
                 <option value="Chien" data-i18n="form.species.dog">Chien</option>
                 <option value="Chat" data-i18n="form.species.cat">Chat</option>
                 <option value="Rongeur ou lapin" data-i18n="form.species.rodent">Rongeur ou lapin</option>
@@ -90,18 +90,18 @@
               </select>
             </div>
             <div class="field">
-              <label for="f-breed"><span data-i18n="form.breed">Race</span> <span class="required">*</span></label>
-              <input id="f-breed" name="race" type="text" required>
+              <label for="f-breed"><span data-i18n="form.breed">Race</span></label>
+              <input id="f-breed" name="race" type="text">
               <span class="hint" data-i18n="form.breed.hint">Les chiens de catégorie I et II ne sont pas acceptés.</span>
             </div>
             <div class="field">
-              <label for="f-count"><span data-i18n="form.count">Nombre d'animaux</span> <span class="required">*</span></label>
-              <input id="f-count" name="nombre" type="number" min="1" max="10" value="1" inputmode="numeric" required>
+              <label for="f-count"><span data-i18n="form.count">Nombre d'animaux</span></label>
+              <input id="f-count" name="nombre" type="number" min="1" max="10" value="1" inputmode="numeric">
             </div>
             <div class="field field--full">
               <label for="f-photo" data-i18n="form.photo">Une photo de votre animal</label>
               <input id="f-photo" name="photo" type="file" accept="image/*">
-              <span class="hint" data-i18n="form.photo.hint">Facultatif. Format image, 5 Mo maximum.</span>
+              <span class="hint" data-i18n="form.photo.hint">Format image, 5 Mo maximum.</span>
               <div class="photo-preview" id="photo-preview"><img alt="" id="photo-preview-img"><span id="photo-preview-name" class="hint"></span></div>
             </div>
           </fieldset>
@@ -109,24 +109,24 @@
           <fieldset>
             <legend data-i18n="form.request">Votre demande</legend>
             <div class="field field--full">
-              <label for="f-service"><span data-i18n="form.service">Service souhaité</span> <span class="required">*</span></label>
-              <select id="f-service" name="service" required>
+              <label for="f-service"><span data-i18n="form.service">Service souhaité</span></label>
+              <select id="f-service" name="service">
                 <option value="Garde à mon domicile" data-slug="gardes" data-i18n="form.service.1">Garde à mon domicile</option>
                 <option value="Visite à votre domicile" data-slug="visites" data-i18n="form.service.2">Visite à votre domicile</option>
                 <option value="Promenade" data-slug="promenades" data-i18n="form.service.3">Promenade</option>
               </select>
             </div>
             <div class="field">
-              <label for="f-from"><span data-i18n="form.from">Du</span> <span class="required">*</span></label>
-              <input id="f-from" name="du" type="date" required>
+              <label for="f-from"><span data-i18n="form.from">Du</span></label>
+              <input id="f-from" name="du" type="date">
             </div>
             <div class="field">
-              <label for="f-to"><span data-i18n="form.to">Au</span> <span class="required">*</span></label>
-              <input id="f-to" name="au" type="date" required>
+              <label for="f-to"><span data-i18n="form.to">Au</span></label>
+              <input id="f-to" name="au" type="date">
             </div>
             <div class="field field--full">
-              <label for="f-message"><span data-i18n="form.message">Votre message</span> <span class="required">*</span></label>
-              <textarea id="f-message" name="message" placeholder="Caractère, habitudes, alimentation, soins particuliers…" data-i18n-placeholder="form.message.ph" required></textarea>
+              <label for="f-message"><span data-i18n="form.message">Votre message</span></label>
+              <textarea id="f-message" name="message" placeholder="Caractère, habitudes, alimentation, soins particuliers…" data-i18n-placeholder="form.message.ph"></textarea>
             </div>
           </fieldset>
 
@@ -139,7 +139,6 @@
 
           <div class="form-actions">
             <button class="btn btn--primary" type="submit" data-i18n="form.send">Envoyer ma demande</button>
-            <span class="hint"><span class="required">*</span> <span data-i18n="form.required">Champs obligatoires</span></span>
           </div>
         </form>
 
@@ -160,9 +159,9 @@
     </div>
   </footer>
 
-  <script src="assets/js/en.js?v=20261229a"></script>
-  <script src="assets/js/es.js?v=20261229a"></script>
-  <script src="assets/js/main.js?v=20261229a"></script>
-  <script src="assets/js/contact.js?v=20261229a"></script>
+  <script src="assets/js/en.js?v=20261229b"></script>
+  <script src="assets/js/es.js?v=20261229b"></script>
+  <script src="assets/js/main.js?v=20261229b"></script>
+  <script src="assets/js/contact.js?v=20261229b"></script>
 </body>
 </html>
