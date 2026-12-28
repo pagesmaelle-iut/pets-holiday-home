@@ -1,15 +1,16 @@
 /* Pets Holiday Home — comportements communs à toutes les pages.
-   - Langue : le français est écrit dans le HTML, l'anglais vient de assets/js/en.js.
+   - Langue : le français est écrit dans le HTML, l'anglais et l'espagnol viennent de assets/js/en.js et es.js.
    - Menu mobile, boutons « Copier », année du pied de page. */
 
 (function () {
   "use strict";
 
-  var EN = window.PHH_EN || {};
+  var DICTS = { en: window.PHH_EN || {}, es: window.PHH_ES || {} };
   var STORAGE_KEY = "phh-lang";
   var UI = {
     fr: { copy: "Copier", copied: "Copié !" },
-    en: { copy: "Copy", copied: "Copied!" }
+    en: { copy: "Copy", copied: "Copied!" },
+    es: { copy: "Copiar", copied: "¡Copiado!" }
   };
   var ATTRS = ["alt", "placeholder", "aria-label", "title", "content"];
   var current = "fr";
@@ -21,13 +22,14 @@
   }
 
   function applyLang(lang) {
-    current = lang === "en" ? "en" : "fr";
+    current = lang === "en" || lang === "es" ? lang : "fr";
+    var dict = DICTS[current];
     document.documentElement.lang = current;
 
     document.querySelectorAll("[data-i18n]").forEach(function (el) {
       var key = el.getAttribute("data-i18n");
       remember(el, "html", el.innerHTML);
-      if (current === "en" && EN[key] !== undefined) el.innerHTML = EN[key];
+      if (dict && dict[key] !== undefined) el.innerHTML = dict[key];
       else el.innerHTML = el.__fr.html;
     });
 
@@ -35,7 +37,7 @@
       document.querySelectorAll("[data-i18n-" + attr + "]").forEach(function (el) {
         var key = el.getAttribute("data-i18n-" + attr);
         remember(el, attr, el.getAttribute(attr));
-        if (current === "en" && EN[key] !== undefined) el.setAttribute(attr, EN[key]);
+        if (dict && dict[key] !== undefined) el.setAttribute(attr, dict[key]);
         else el.setAttribute(attr, el.__fr[attr]);
       });
     });
@@ -53,9 +55,10 @@
   function initialLang() {
     try {
       var saved = localStorage.getItem(STORAGE_KEY);
-      if (saved === "fr" || saved === "en") return saved;
+      if (saved === "fr" || saved === "en" || saved === "es") return saved;
     } catch (e) { /* stockage indisponible */ }
-    return (navigator.language || "fr").toLowerCase().indexOf("fr") === 0 ? "fr" : "en";
+    var nav = (navigator.language || "fr").toLowerCase().slice(0, 2);
+    return nav === "fr" || nav === "es" ? nav : "en";
   }
 
   document.querySelectorAll("[data-lang]").forEach(function (btn) {

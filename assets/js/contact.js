@@ -48,6 +48,20 @@
       mailPhoto: "Your email app is opening with the request already written. Remember to attach your pet's photo before sending.",
       subject: "Pet sitting request",
       labels: ["Name", "Phone", "Email", "Pet", "Species", "Breed", "Number of pets", "Service", "From", "To"]
+    },
+    es: {
+      missing: "Por favor, rellene los campos obligatorios.",
+      email: "El correo electrónico no parece válido.",
+      dates: "La fecha de fin debe ser posterior a la fecha de inicio.",
+      photo: "La foto supera los 5 MB. Por favor, elija una más ligera.",
+      sending: "Enviando…",
+      sent: "¡Gracias! Su solicitud se ha enviado correctamente. Le responderé muy pronto.",
+      sentPhoto: "¡Gracias! Su solicitud se ha enviado. No se ha podido adjuntar la foto: podrá enviármela por correo cuando le responda.",
+      failed: "El envío no ha funcionado. Puede contactarme por teléfono o por correo electrónico.",
+      mail: "Se abre su aplicación de correo con la solicitud ya redactada. Solo queda enviarla.",
+      mailPhoto: "Se abre su aplicación de correo con la solicitud ya redactada. Recuerde adjuntar la foto de su animal antes de enviarla.",
+      subject: "Solicitud de cuidado",
+      labels: ["Nombre", "Teléfono", "Correo", "Animal", "Especie", "Raza", "Número de animales", "Servicio", "Del", "Al"]
     }
   };
 
@@ -60,7 +74,7 @@
   var photo = document.getElementById("f-photo");
   var service = document.getElementById("f-service");
 
-  function t() { return T[document.documentElement.lang === "en" ? "en" : "fr"]; }
+  function t() { return T[document.documentElement.lang] || T.fr; }
 
   function say(kind, text) {
     status.className = "form-status " + (kind === "error" ? "is-error" : "is-ok");

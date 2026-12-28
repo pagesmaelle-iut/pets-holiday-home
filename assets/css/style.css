@@ -890,3 +890,36 @@ p { margin: 0; }
   text-decoration: none;
 }
 .coords a.copy:hover { text-decoration: none; }
+
+/* =====================================================================
+   Ajustements : espacements, bandeau des diplômes, pied de page
+   ===================================================================== */
+/* Moins de blanc entre le titre d'une page et son contenu */
+.page-hero { padding-block: clamp(36px, 5vw, 60px) clamp(28px, 3.500vw, 44px); }
+.page-hero + .section { padding-top: clamp(32px, 4vw, 52px); }
+
+/* Les quatre pastilles du bandeau des diplômes, toutes en doré */
+.creds .badge, .creds .badge--no { background: var(--honey); }
+
+/* Pied de page : logo et slogan seuls, centrés */
+.site-footer { padding-block: 56px 28px; text-align: center; }
+.footer-brand {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  max-width: none;
+}
+.footer-brand img { width: 140px; height: 140px; margin-bottom: 8px; }
+.footer-brand strong { font-size: clamp(1.6rem, 3vw, 2rem); }
+.footer-slogan {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: clamp(1.05rem, 4.200vw, 1.5rem);
+  color: var(--honey);
+  white-space: nowrap;
+}
+.footer-bottom { margin-top: 32px; }
+
+/* Trois langues : boutons un peu plus compacts */
+.lang button { padding: 5px 9px; }
