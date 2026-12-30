@@ -6,3 +6,9 @@
 - [ ] **Texte de présentation** : remplacer le paragraphe provisoire de l'accueil.
 - [ ] **Coordonnées** : décider si un téléphone, un e-mail ou l'adresse postale sont affichés sur le site.
 - [ ] **Nom de domaine** (facultatif) : par exemple `petsholidayhome.fr`.
+
+# Avis clients
+
+- Lien à envoyer aux clients : `avis.html` (page absente du menu et des moteurs de recherche).
+- Les avis arrivent par e-mail ; rien n'est publié automatiquement.
+- Pour publier un avis : l'ajouter dans `assets/js/avis.js`. La section « Avis » apparaît en bas de la page Services dès qu'il y en a un.

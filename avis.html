@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="meta.avis.title">Laisser un avis · Pets Holiday Home</title>
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" type="image/png" href="assets/img/favicon.png">
+  <link rel="stylesheet" href="assets/css/style.css?v=20261230c">
+</head>
+<body>
+
+  <!-- ============ EN-TÊTE (identique sur toutes les pages) ============ -->
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html">
+        <img src="assets/img/logo-192.png" alt="" width="52" height="52">
+        <span>Pets Holiday Home</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-controls="nav" aria-expanded="false" aria-label="Ouvrir le menu" data-i18n-aria-label="nav.menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav" id="nav">
+        <ul>
+          <li><a href="index.html" data-i18n="nav.home">Accueil</a></li>
+          <li><a href="services.html" data-i18n="nav.services">Services</a></li>
+          <li><a href="photos.html" data-i18n="nav.photos">Photos</a></li>
+          <li><a href="videos.html" data-i18n="nav.videos">Vidéos</a></li>
+          <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+        <div class="lang" role="group" aria-label="Langue / Language / Idioma">
+          <button type="button" data-lang="fr" aria-pressed="true">FR</button>
+          <button type="button" data-lang="en" aria-pressed="false">EN</button>
+          <button type="button" data-lang="es" aria-pressed="false">ES</button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="page-hero">
+      <div class="wrap">
+        <div class="stack">
+          <span class="eyebrow" data-i18n="avis.eyebrow">Votre avis</span>
+          <h1 data-i18n="avis.h1">Votre avis <em>compte beaucoup</em></h1>
+          <p class="lead" data-i18n="avis.lead">Vous m'avez confié votre compagnon ? Quelques mots de votre part aideront d'autres maîtres à partir l'esprit tranquille.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap contact-layout contact-layout--single">
+
+        <form class="form" id="review-form" novalidate>
+          <div class="field">
+            <label for="a-name" data-i18n="avis.name">Votre prénom</label>
+            <input id="a-name" name="prenom" type="text" autocomplete="given-name">
+          </div>
+          <div class="field">
+            <label for="a-pet" data-i18n="avis.pet">Votre animal</label>
+            <input id="a-pet" name="animal" type="text" placeholder="Nala, golden retriever" data-i18n-placeholder="avis.pet.ph">
+          </div>
+          <div class="field field--full">
+            <label for="a-service" data-i18n="avis.service">Service utilisé</label>
+            <select id="a-service" name="service">
+              <option value="Garde à mon domicile" data-i18n="form.service.1">Garde à mon domicile</option>
+              <option value="Visite à votre domicile" data-i18n="form.service.2">Visite à votre domicile</option>
+              <option value="Promenade" data-i18n="form.service.3">Promenade</option>
+            </select>
+          </div>
+          <fieldset class="rating-field">
+            <legend data-i18n="avis.rating">Votre note</legend>
+            <div class="rating">
+              <input type="radio" name="note" id="a-note-5" value="5"><label for="a-note-5" title="5 / 5"><span>5 / 5</span></label>
+              <input type="radio" name="note" id="a-note-4" value="4"><label for="a-note-4" title="4 / 5"><span>4 / 5</span></label>
+              <input type="radio" name="note" id="a-note-3" value="3"><label for="a-note-3" title="3 / 5"><span>3 / 5</span></label>
+              <input type="radio" name="note" id="a-note-2" value="2"><label for="a-note-2" title="2 / 5"><span>2 / 5</span></label>
+              <input type="radio" name="note" id="a-note-1" value="1"><label for="a-note-1" title="1 / 5"><span>1 / 5</span></label>
+            </div>
+          </fieldset>
+          <div class="field field--full">
+            <label for="a-text" data-i18n="avis.text">Votre avis</label>
+            <textarea id="a-text" name="avis" placeholder="Comment s'est passée la garde de votre animal ?" data-i18n-placeholder="avis.text.ph"></textarea>
+          </div>
+          <label class="check field--full" for="a-consent">
+            <input type="checkbox" id="a-consent" name="accord">
+            <span data-i18n="avis.consent">J'accepte que mon avis soit publié sur le site Pets Holiday Home, avec mon prénom et celui de mon animal.</span>
+          </label>
+
+          <!-- Champ piège invisible : seuls les robots le cochent -->
+          <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" hidden>
+
+          <p class="form-status" id="review-status" role="status" aria-live="polite"></p>
+
+          <div class="form-actions">
+            <button class="btn btn--primary" type="submit" data-i18n="avis.send">Envoyer mon avis</button>
+          </div>
+        </form>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ PIED DE PAGE (identique sur toutes les pages) ============ -->
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-brand">
+        <img src="assets/img/logo.png" alt="" width="140" height="140">
+        <strong>Pets Holiday Home</strong>
+        <span class="footer-slogan" data-i18n="footer.tagline">Des animaux heureux, des maîtres sereins.</span>
+      </div>
+      <p class="footer-bottom">© <span data-year>2026</span> Pets Holiday Home. <span data-i18n="footer.rights">Tous droits réservés.</span></p>
+    </div>
+  </footer>
+
+  <script src="assets/js/en.js?v=20261230c"></script>
+  <script src="assets/js/es.js?v=20261230c"></script>
+  <script src="assets/js/main.js?v=20261230c"></script>
+  <script src="assets/js/review.js?v=20261230c"></script>
+</body>
+</html>

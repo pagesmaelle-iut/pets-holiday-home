@@ -176,5 +176,22 @@ window.PHH_EN = {
   "form.service.2": "Visit to your home",
   "form.service.3": "Walk",
   "form.notice": "Sending this form does not book your dates or the chosen service: your request is only confirmed once Valérie has approved it.",
-  "svc.news": "Updates in photos and videos"
+  "svc.news": "Updates in photos and videos",
+
+  /* ---------- Avis ---------- */
+  "reviews.eyebrow": "Reviews",
+  "reviews.h2": "They <em>trusted me</em>",
+  "meta.avis.title": "Leave a review · Pets Holiday Home",
+  "avis.eyebrow": "Your review",
+  "avis.h1": "Your opinion <em>matters a lot</em>",
+  "avis.lead": "You entrusted me with your companion? A few words from you will help other owners leave with peace of mind.",
+  "avis.name": "Your first name",
+  "avis.pet": "Your pet",
+  "avis.pet.ph": "Nala, golden retriever",
+  "avis.service": "Service used",
+  "avis.rating": "Your rating",
+  "avis.text": "Your review",
+  "avis.text.ph": "How did your pet's stay go?",
+  "avis.consent": "I agree that my review may be published on the Pets Holiday Home website, with my first name and my pet's name.",
+  "avis.send": "Send my review"
 };

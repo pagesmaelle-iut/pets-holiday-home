@@ -2,6 +2,9 @@
    - Langue : le français est écrit dans le HTML, l'anglais et l'espagnol viennent de assets/js/en.js et es.js.
    - Menu mobile, boutons « Copier », année du pied de page. */
 
+/* Clé du service de formulaires Web3Forms (demandes de garde et avis) */
+window.PHH_WEB3FORMS_KEY = "8a5847a0-54ee-4531-81f3-2f928a2c1e4e";
+
 (function () {
   "use strict";
 
@@ -140,6 +143,39 @@
     box.addEventListener("click", function (e) {
       if (e.target !== big) box.close();
     });
+  }
+
+  /* ----- Avis clients : affichés à partir de assets/js/avis.js ----- */
+  var reviewsBox = document.getElementById("reviews-list");
+  var reviews = window.PHH_AVIS || [];
+  if (reviewsBox && reviews.length) {
+    reviews.forEach(function (r) {
+      var note = Math.max(1, Math.min(5, parseInt(r.note, 10) || 5));
+      var card = document.createElement("figure");
+      card.className = "review";
+      var stars = document.createElement("div");
+      stars.className = "review-stars";
+      stars.setAttribute("role", "img");
+      stars.setAttribute("aria-label", note + " / 5");
+      stars.textContent = "★★★★★".slice(0, note) + "☆☆☆☆☆".slice(0, 5 - note);
+      var text = document.createElement("blockquote");
+      text.textContent = r.texte || "";
+      var who = document.createElement("figcaption");
+      var name = document.createElement("strong");
+      name.textContent = r.prenom || "";
+      who.appendChild(name);
+      var detail = [r.animal, r.service].filter(Boolean).join(" · ");
+      if (detail) {
+        var small = document.createElement("span");
+        small.textContent = detail;
+        who.appendChild(small);
+      }
+      card.appendChild(stars);
+      card.appendChild(text);
+      card.appendChild(who);
+      reviewsBox.appendChild(card);
+    });
+    document.getElementById("reviews").hidden = false;
   }
 
   /* ----- Année du pied de page ----- */

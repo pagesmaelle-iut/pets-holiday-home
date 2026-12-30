@@ -4,8 +4,7 @@
    Un site statique ne peut pas envoyer d'e-mail tout seul : l'envoi passe par
    le service Web3Forms (https://web3forms.com).
 
-   POUR L'ACTIVER : coller la clé reçue par e-mail entre les guillemets de
-   WEB3FORMS_KEY ci-dessous. Tant que la clé est vide, le bouton ouvre la
+   La clé du service est définie en haut de assets/js/main.js. Tant que la clé est vide, le bouton ouvre la
    messagerie du visiteur avec la demande déjà rédigée (solution de secours).
 
    L'offre gratuite n'accepte pas les pièces jointes : le formulaire n'a donc
@@ -15,7 +14,7 @@
 (function () {
   "use strict";
 
-  var WEB3FORMS_KEY = "8a5847a0-54ee-4531-81f3-2f928a2c1e4e";
+  var WEB3FORMS_KEY = window.PHH_WEB3FORMS_KEY || "";
   var FORM_ENDPOINT = "https://api.web3forms.com/submit";
   var MAIL_TO = "valchris9@hotmail.fr";
 
