@@ -1,7 +1,7 @@
 # À faire
 
 - [x] **Formulaire de contact** : branché sur Web3Forms et testé. L'offre gratuite n'accepte pas les pièces jointes, donc pas de champ photo : le visiteur envoie la photo par e-mail en répondant à Valérie.
-- [ ] **Photos** : une photo par service, galerie de la page Photos (le portrait de Valérie est en place).
+- [ ] **Photos** : galerie de la page Photos (le portrait de Valérie et les photos des services sont en place).
 - [ ] **Vidéos** : fichiers pour la page Vidéos.
 - [x] **Texte de présentation** : remplacer le paragraphe provisoire de l'accueil.
 - [ ] **Coordonnées** : décider si un téléphone, un e-mail ou l'adresse postale sont affichés sur le site.
