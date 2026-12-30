@@ -3,7 +3,7 @@
 - [x] **Formulaire de contact** : branché sur Web3Forms et testé. L'offre gratuite n'accepte pas les pièces jointes, donc pas de champ photo : le visiteur envoie la photo par e-mail en répondant à Valérie.
 - [ ] **Photos** : portrait de Valérie (accueil), une photo par service, galerie de la page Photos.
 - [ ] **Vidéos** : fichiers pour la page Vidéos.
-- [ ] **Texte de présentation** : remplacer le paragraphe provisoire de l'accueil.
+- [x] **Texte de présentation** : remplacer le paragraphe provisoire de l'accueil.
 - [ ] **Coordonnées** : décider si un téléphone, un e-mail ou l'adresse postale sont affichés sur le site.
 - [ ] **Nom de domaine** (facultatif) : par exemple `petsholidayhome.fr`.
 

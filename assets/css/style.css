@@ -1025,3 +1025,6 @@ p { margin: 0; }
 .rating input:focus-visible + label { outline: 2px solid var(--sage); outline-offset: 3px; border-radius: 4px; }
 .check { display: flex; align-items: flex-start; gap: 12px; font-size: 0.95rem; cursor: pointer; }
 .check input { width: 20px; height: 20px; margin-top: 3px; flex-shrink: 0; accent-color: var(--honey); }
+
+/* Présentation longue : le portrait reste en haut, à côté du début du texte */
+.about { align-items: start; }
