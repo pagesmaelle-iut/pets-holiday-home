@@ -170,6 +170,7 @@ window.PHH_EN = {
   "form.message": "Your message",
   "form.message.ph": "Temperament, habits, diet, special care…",
   "form.send": "Send my request",
+  "form.phototip": "A photo of your pet is welcome: you can email it when Valérie replies.",
   "form.required": "Required fields",
   "form.service.1": "Boarding at my home",
   "form.service.2": "Visit to your home",

@@ -972,3 +972,13 @@ p { margin: 0; }
   .page-hero .hero-split { grid-template-columns: 1fr; }
   .wide-only { display: none; }
 }
+
+/* ---------- Formulaire : invitation à envoyer une photo ---------- */
+.photo-tip {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 0.95rem;
+  color: var(--bark);
+}
+.photo-tip svg { width: 26px; height: 26px; flex-shrink: 0; color: var(--honey); }

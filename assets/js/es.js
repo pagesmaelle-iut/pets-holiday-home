@@ -139,6 +139,7 @@ window.PHH_ES = {
   "form.message": "Su mensaje",
   "form.message.ph": "Carácter, costumbres, alimentación, cuidados especiales…",
   "form.send": "Enviar mi solicitud",
+  "form.phototip": "Una foto de su animal será bienvenida: podrá enviarla por correo cuando Valérie le responda.",
   "form.required": "Campos obligatorios",
   "form.service.1": "Alojamiento en mi casa",
   "form.service.2": "Visita a su domicilio",

@@ -1,6 +1,6 @@
 # À faire
 
-- [ ] **Formulaire de contact** : la clé Web3Forms est en place. Reste à faire un envoi de test depuis la page Contact, et à vérifier si l'offre accepte les pièces jointes (`SEND_PHOTO` dans `assets/js/contact.js`).
+- [x] **Formulaire de contact** : branché sur Web3Forms et testé. L'offre gratuite n'accepte pas les pièces jointes, donc pas de champ photo : le visiteur envoie la photo par e-mail en répondant à Valérie.
 - [ ] **Photos** : portrait de Valérie (accueil), une photo par service, galerie de la page Photos.
 - [ ] **Vidéos** : fichiers pour la page Vidéos.
 - [ ] **Texte de présentation** : remplacer le paragraphe provisoire de l'accueil.
