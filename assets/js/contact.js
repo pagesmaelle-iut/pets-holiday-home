@@ -14,10 +14,10 @@
 (function () {
   "use strict";
 
-  var WEB3FORMS_KEY = "";
+  var WEB3FORMS_KEY = "8a5847a0-54ee-4531-81f3-2f928a2c1e4e";
   var SEND_PHOTO = false;
   var FORM_ENDPOINT = "https://api.web3forms.com/submit";
-  var MAIL_TO = "valerielethor@laposte.net";
+  var MAIL_TO = "valchris9@hotmail.fr";
   var MAX_PHOTO = 5 * 1024 * 1024;
 
   var T = {
