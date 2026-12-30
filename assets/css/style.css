@@ -1028,3 +1028,15 @@ p { margin: 0; }
 
 /* Présentation longue : le portrait reste en haut, à côté du début du texte */
 .about { align-items: start; }
+
+/* Portrait de Valérie (photo au format paysage) */
+.about-photo { max-width: 480px; }
+.about-img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: var(--radius);
+  border: 6px solid var(--white);
+  box-shadow: 0 18px 40px -24px rgba(47, 33, 24, 0.45);
+}
+@media (max-width: 900px) { .about-photo { max-width: 420px; } }

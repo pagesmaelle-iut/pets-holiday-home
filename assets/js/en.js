@@ -73,7 +73,8 @@ window.PHH_EN = {
   "about.p7": "Today I no longer have pets of my own, but depending on the dates requested, your pet may be in the company of another animal I am looking after.",
   "about.p8": "I hold the ACACED certificate for dogs, cats and small pets (required in France to look after animals)<br>and I am trained in first aid for dogs and cats.",
   "about.p9": "Love, care and time spent with them are the recipe for their well-being, and I put it at your service.",
-  "about.photo": "Portrait coming soon",
+  "about.photo.alt": "Valérie, smiling, with two dogs",
+  "hero.logo.alt": "Pets Holiday Home logo: a Dalmatian, a cocker spaniel, a cat and a rabbit in front of a little house",
   "about.quote": "“Because they are part of the family.”",
 
   "values.eyebrow": "My commitments",

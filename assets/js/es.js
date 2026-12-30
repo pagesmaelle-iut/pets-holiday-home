@@ -50,7 +50,8 @@ window.PHH_ES = {
   "about.p7": "Hoy ya no tengo animales de compañía, pero según las fechas solicitadas, su animal puede encontrarse en compañía de otro animal que esté cuidando.",
   "about.p8": "Tengo el ACACED para perros, gatos y NAC (obligatorio en Francia para cuidar animales)<br>y una formación en primeros auxilios para perros y gatos.",
   "about.p9": "El amor, los cuidados y el tiempo que paso con ellos son la receta de su bienestar, que pongo a su disposición.",
-  "about.photo": "Retrato próximamente",
+  "about.photo.alt": "Valérie, sonriente, con dos perros",
+  "hero.logo.alt": "Logotipo de Pets Holiday Home: un dálmata, un cocker, un gato y un conejo delante de una casita",
   "about.quote": "«Porque forman parte de la familia.»",
 
   "values.eyebrow": "Mis compromisos",
