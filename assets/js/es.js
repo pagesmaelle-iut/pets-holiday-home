@@ -153,7 +153,7 @@ window.PHH_ES = {
   "meta.avis.title": "Dejar una opinión · Pets Holiday Home",
   "avis.eyebrow": "Su opinión",
   "avis.h1": "Su opinión <em>cuenta mucho</em>",
-  "avis.lead": "¿Me confió a su compañero? Unas palabras suyas ayudarán a otros dueños a marcharse con tranquilidad.",
+  "avis.lead": "Me confió a su compañero. Unas palabras suyas ayudarán a otros dueños a marcharse con tranquilidad.",
   "avis.name": "Su nombre",
   "avis.pet": "Su animal",
   "avis.pet.ph": "Nala, golden retriever",

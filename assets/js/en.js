@@ -184,7 +184,7 @@ window.PHH_EN = {
   "meta.avis.title": "Leave a review · Pets Holiday Home",
   "avis.eyebrow": "Your review",
   "avis.h1": "Your opinion <em>matters a lot</em>",
-  "avis.lead": "You entrusted me with your companion? A few words from you will help other owners leave with peace of mind.",
+  "avis.lead": "You entrusted me with your companion. A few words from you will help other owners leave with peace of mind.",
   "avis.name": "Your first name",
   "avis.pet": "Your pet",
   "avis.pet.ph": "Nala, golden retriever",
