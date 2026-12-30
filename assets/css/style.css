@@ -1051,3 +1051,18 @@ p { margin: 0; }
   object-position: center 30%;
   background: var(--paper);
 }
+
+/* ---------- Galerie en mosaïque : chaque photo garde son format ---------- */
+.gallery--mosaic { display: block; columns: 4 240px; column-gap: 16px; }
+.gallery--mosaic a {
+  display: block;
+  aspect-ratio: auto;
+  margin: 0 0 16px;
+  break-inside: avoid;
+  background: var(--paper);
+}
+.gallery--mosaic a img { display: block; width: 100%; height: auto; }
+@media (max-width: 560px) { .gallery--mosaic { columns: 2; column-gap: 10px; } .gallery--mosaic a { margin-bottom: 10px; } }
+
+/* Accueil : deux photos de Valérie l'une sous l'autre */
+.about-photo { display: grid; gap: 20px; }

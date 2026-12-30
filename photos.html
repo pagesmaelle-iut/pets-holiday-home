@@ -6,7 +6,7 @@
   <title data-i18n="meta.photos.title">Photos · Pets Holiday Home</title>
   <meta name="description" data-i18n-content="meta.photos.desc" content="Photos des animaux gardés par Pets Holiday Home au Thor.">
   <link rel="icon" type="image/png" href="assets/img/favicon.png?v=2">
-  <link rel="stylesheet" href="assets/css/style.css?v=20261230i">
+  <link rel="stylesheet" href="assets/css/style.css?v=20261230j">
 </head>
 <body>
 
@@ -53,21 +53,43 @@
 
     <section class="section">
       <div class="wrap">
-        <p class="note" data-i18n="photos.note">Les photos arrivent bientôt. En attendant, n'hésitez pas à me contacter pour en recevoir.</p>
-
-        <!-- Pour ajouter une photo, remplacer un bloc « ph » par :
-             <a href="assets/img/photos/nom.jpg"><img src="assets/img/photos/nom.jpg" alt="Description de la photo" loading="lazy"></a>
-             Un clic sur la photo l'ouvre en grand. -->
-        <div class="gallery" data-lightbox>
-          <div class="ph "><span data-i18n="ph.soon">Photo à venir</span></div>
-          <div class="ph "><span data-i18n="ph.soon">Photo à venir</span></div>
-          <div class="ph "><span data-i18n="ph.soon">Photo à venir</span></div>
-          <div class="ph "><span data-i18n="ph.soon">Photo à venir</span></div>
-          <div class="ph "><span data-i18n="ph.soon">Photo à venir</span></div>
-          <div class="ph "><span data-i18n="ph.soon">Photo à venir</span></div>
-          <div class="ph "><span data-i18n="ph.soon">Photo à venir</span></div>
-          <div class="ph "><span data-i18n="ph.soon">Photo à venir</span></div>
-          <div class="ph "><span data-i18n="ph.soon">Photo à venir</span></div>
+        <!-- Pour ajouter une photo : déposer l'image dans assets/img/photos/ puis ajouter une ligne
+             <a href="assets/img/photos/nom.jpg"><img src="assets/img/photos/nom.jpg" alt="Description" loading="lazy"></a>
+             Un clic sur une photo l'ouvre en grand. -->
+        <div class="gallery gallery--mosaic" data-lightbox>
+          <a href="assets/img/photos/husky.jpg"><img src="assets/img/photos/husky-m.jpg" alt="Valérie allongée près d'un husky aux yeux bleus" data-i18n-alt="gal.husky" width="640" height="852" loading="lazy"></a>
+          <a href="assets/img/photos/border-collie-beagle.jpg"><img src="assets/img/photos/border-collie-beagle-m.jpg" alt="Un border collie et un beagle allongés à l'ombre dans le jardin" data-i18n-alt="gal.border-collie-beagle" width="760" height="570" loading="lazy"></a>
+          <a href="assets/img/photos/whippet-calin.jpg"><img src="assets/img/photos/whippet-calin-m.jpg" alt="Valérie tient un jeune whippet contre elle en promenade" data-i18n-alt="gal.whippet-calin" width="640" height="854" loading="lazy"></a>
+          <a href="assets/img/photos/frisbee.jpg"><img src="assets/img/photos/frisbee-m.jpg" alt="Un chien bringé rapporte un frisbee dans le jardin" data-i18n-alt="gal.frisbee" width="640" height="853" loading="lazy"></a>
+          <a href="assets/img/photos/westie-bisou.jpg"><img src="assets/img/photos/westie-bisou-m.jpg" alt="Un westie debout contre Valérie lui fait un bisou" data-i18n-alt="gal.westie-bisou" width="640" height="853" loading="lazy"></a>
+          <a href="assets/img/photos/chat.jpg"><img src="assets/img/photos/chat-m.jpg" alt="Un chat gris à poils longs assis sur une table de jardin" data-i18n-alt="gal.chat" width="640" height="909" loading="lazy"></a>
+          <a href="assets/img/photos/selfie-terrasse.jpg"><img src="assets/img/photos/selfie-terrasse-m.jpg" alt="Valérie et un chien fauve souriant sur la terrasse" data-i18n-alt="gal.selfie-terrasse" width="760" height="570" loading="lazy"></a>
+          <a href="assets/img/photos/cavalier.jpg"><img src="assets/img/photos/cavalier-m.jpg" alt="Un cavalier king charles dans les bras de Valérie" data-i18n-alt="gal.cavalier" width="640" height="850" loading="lazy"></a>
+          <a href="assets/img/photos/promenade-foret.jpg"><img src="assets/img/photos/promenade-foret-m.jpg" alt="Un chien blanc et roux tout joyeux en promenade sur un chemin forestier" data-i18n-alt="gal.promenade-foret" width="640" height="910" loading="lazy"></a>
+          <a href="assets/img/photos/border-collie.jpg"><img src="assets/img/photos/border-collie-m.jpg" alt="Valérie assise avec un border collie dans les bras" data-i18n-alt="gal.border-collie" width="640" height="961" loading="lazy"></a>
+          <a href="assets/img/photos/dalmatien.jpg"><img src="assets/img/photos/dalmatien-m.jpg" alt="Un dalmatien assis, la gueule ouverte comme un sourire" data-i18n-alt="gal.dalmatien" width="640" height="783" loading="lazy"></a>
+          <a href="assets/img/photos/jack-russell-bisou.jpg"><img src="assets/img/photos/jack-russell-bisou-m.jpg" alt="Valérie fait un bisou à un jack russell qu'elle porte" data-i18n-alt="gal.jack-russell-bisou" width="640" height="963" loading="lazy"></a>
+          <a href="assets/img/photos/labrador.jpg"><img src="assets/img/photos/labrador-m.jpg" alt="Un labrador noir pose ses pattes sur les genoux de Valérie" data-i18n-alt="gal.labrador" width="640" height="937" loading="lazy"></a>
+          <a href="assets/img/photos/berger-australien.jpg"><img src="assets/img/photos/berger-australien-m.jpg" alt="Valérie avec un jeune berger australien sur les genoux" data-i18n-alt="gal.berger-australien" width="760" height="610" loading="lazy"></a>
+          <a href="assets/img/photos/malinois-balle.jpg"><img src="assets/img/photos/malinois-balle-m.jpg" alt="Un jeune malinois tient sa balle dans la gueule" data-i18n-alt="gal.malinois-balle" width="640" height="1138" loading="lazy"></a>
+          <a href="assets/img/photos/westie-noel.jpg"><img src="assets/img/photos/westie-noel-m.jpg" alt="Valérie et un westie devant le sapin de Noël" data-i18n-alt="gal.westie-noel" width="640" height="963" loading="lazy"></a>
+          <a href="assets/img/photos/bisou-soleil.jpg"><img src="assets/img/photos/bisou-soleil-m.jpg" alt="Valérie embrasse un chien noir et feu au soleil" data-i18n-alt="gal.bisou-soleil" width="640" height="853" loading="lazy"></a>
+          <a href="assets/img/photos/deux-chiens.jpg"><img src="assets/img/photos/deux-chiens-m.jpg" alt="Valérie accroupie entre deux chiens, l'un allongé, l'autre contre elle" data-i18n-alt="gal.deux-chiens" width="760" height="424" loading="lazy"></a>
+          <a href="assets/img/photos/jack-russell-fauteuil.jpg"><img src="assets/img/photos/jack-russell-fauteuil-m.jpg" alt="Valérie dans un fauteuil avec un jack russell sur les genoux" data-i18n-alt="gal.jack-russell-fauteuil" width="640" height="850" loading="lazy"></a>
+          <a href="assets/img/photos/promenade-sorgue.jpg"><img src="assets/img/photos/promenade-sorgue-m.jpg" alt="Un chien noir en promenade au bord de l'eau" data-i18n-alt="gal.promenade-sorgue" width="640" height="848" loading="lazy"></a>
+          <a href="assets/img/photos/cocker.jpg"><img src="assets/img/photos/cocker-m.jpg" alt="Valérie serre un cocker noir dans ses bras" data-i18n-alt="gal.cocker" width="640" height="853" loading="lazy"></a>
+          <a href="assets/img/photos/dalmatien-calin.jpg"><img src="assets/img/photos/dalmatien-calin-m.jpg" alt="Un dalmatien marron pose la tête contre celle de Valérie" data-i18n-alt="gal.dalmatien-calin" width="760" height="608" loading="lazy"></a>
+          <a href="assets/img/photos/noel-trio.jpg"><img src="assets/img/photos/noel-trio-m.jpg" alt="Valérie devant le sapin avec un whippet, un border collie et un westie" data-i18n-alt="gal.noel-trio" width="640" height="1007" loading="lazy"></a>
+          <a href="assets/img/photos/promenade-duo.jpg"><img src="assets/img/photos/promenade-duo-m.jpg" alt="Deux chiens en laisse sur un chemin de campagne" data-i18n-alt="gal.promenade-duo" width="640" height="1138" loading="lazy"></a>
+          <a href="assets/img/photos/yorkshire.jpg"><img src="assets/img/photos/yorkshire-m.jpg" alt="Valérie joue contre joue avec un petit yorkshire" data-i18n-alt="gal.yorkshire" width="640" height="702" loading="lazy"></a>
+          <a href="assets/img/photos/berger-allemand.jpg"><img src="assets/img/photos/berger-allemand-m.jpg" alt="Valérie enlace un berger allemand à poils longs" data-i18n-alt="gal.berger-allemand" width="640" height="853" loading="lazy"></a>
+          <a href="assets/img/photos/westie-gamelles.jpg"><img src="assets/img/photos/westie-gamelles-m.jpg" alt="Un westie devant ses gamelles d'eau et de croquettes" data-i18n-alt="gal.westie-gamelles" width="640" height="853" loading="lazy"></a>
+          <a href="assets/img/photos/calin-fauteuil.jpg"><img src="assets/img/photos/calin-fauteuil-m.jpg" alt="Valérie dans un fauteuil, un chien blanc et roux allongé sur ses genoux" data-i18n-alt="gal.calin-fauteuil" width="640" height="853" loading="lazy"></a>
+          <a href="assets/img/photos/regard.jpg"><img src="assets/img/photos/regard-m.jpg" alt="Gros plan sur un chien noir et feu qui se fait caresser" data-i18n-alt="gal.regard" width="640" height="1138" loading="lazy"></a>
+          <a href="assets/img/photos/jouet.jpg"><img src="assets/img/photos/jouet-m.jpg" alt="Un chien bringé joue avec une peluche rose dans l'herbe" data-i18n-alt="gal.jouet" width="640" height="1138" loading="lazy"></a>
+          <a href="assets/img/photos/chiot.jpg"><img src="assets/img/photos/chiot-m.jpg" alt="Valérie porte un jeune chien fauve contre sa joue" data-i18n-alt="gal.chiot" width="640" height="963" loading="lazy"></a>
+          <a href="assets/img/photos/malinois-jardin.jpg"><img src="assets/img/photos/malinois-jardin-m.jpg" alt="Un malinois dans un jardin, près d'un palmier" data-i18n-alt="gal.malinois-jardin" width="640" height="1138" loading="lazy"></a>
+          <a href="assets/img/photos/sieste.jpg"><img src="assets/img/photos/sieste-m.jpg" alt="Un chien blanc et roux se fait câliner, allongé sur le carrelage" data-i18n-alt="gal.sieste" width="760" height="570" loading="lazy"></a>
         </div>
       </div>
     </section>
@@ -86,8 +108,8 @@
     </div>
   </footer>
 
-  <script src="assets/js/en.js?v=20261230i"></script>
-  <script src="assets/js/es.js?v=20261230i"></script>
-  <script src="assets/js/main.js?v=20261230i"></script>
+  <script src="assets/js/en.js?v=20261230j"></script>
+  <script src="assets/js/es.js?v=20261230j"></script>
+  <script src="assets/js/main.js?v=20261230j"></script>
 </body>
 </html>
