@@ -66,8 +66,6 @@ window.PHH_EN = {
 
   "about.eyebrow": "Your pet sitter",
   "about.h2": "Hello, I'm <em>Valérie</em>",
-  "about.p1": "I welcome your companions in Le Thor, in our family home, and look after them as if they were my own.",
-  "about.p2": "Your pet shares our family life, with cuddles, comfort, play and walks, and enjoys a 1,100 m² garden.<br>No kennels and no cages here: they sleep in the house.",
   "about.p3": "Our pets are our babies: they are part of the family and we love them with all our heart. Leaving for a holiday, for work or for medical care is heartbreaking, and brings worry about our pet's well-being while far from us. I know this concern because I have always had animals at home: cats, dogs, tortoises, fish, hamsters. I know what it means to you.",
   "about.p4": "So I offer to welcome them into my home so that they are never alone, in a detached house with a large private garden of 1,100 m², secured by high boundary walls of 2.20 m.",
   "about.p5": "I can also come to your home for visits (around the town of Le Thor), to keep your pet company, play with them, take them for a walk and feed them without changing their habits and way of life.",

@@ -43,8 +43,6 @@ window.PHH_ES = {
 
   "about.eyebrow": "Su cuidadora",
   "about.h2": "Hola, soy <em>Valérie</em>",
-  "about.p1": "Recibo a sus compañeros en Le Thor, en nuestra casa familiar, y cuido de ellos como si fueran míos.",
-  "about.p2": "Su animal comparte nuestra vida familiar entre mimos, comodidad, juegos y paseos, y disfruta de un jardín de 1100 m².<br>Aquí no hay boxes ni jaulas: duerme dentro de casa.",
   "about.p3": "Los animales de compañía son nuestros bebés: forman parte de la familia y los queremos con todo nuestro corazón. Irse de vacaciones, al trabajo o por motivos de salud es un desgarro, una preocupación por el bienestar de nuestro animal lejos de nosotros. Conozco esa inquietud porque siempre he tenido animales en casa: gatos, perros, tortugas, peces, hámsteres. Sé lo que representa para usted.",
   "about.p4": "Por eso le propongo recibirlos en mi casa para que nunca estén solos, en una vivienda individual con un gran jardín privado de 1100 m², protegido por altos muros de cerramiento de 2,20 m.",
   "about.p5": "También puedo ir a su domicilio para hacer visitas (en los alrededores de Le Thor), para hacer compañía a su animal, jugar con él, sacarlo a pasear y darle de comer sin cambiar sus costumbres ni su ritmo de vida.",
