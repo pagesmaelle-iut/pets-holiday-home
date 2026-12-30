@@ -1,4 +1,4 @@
-/* Pets Holiday Home — avis publiés sur la page Services.
+/* Pets Holiday Home — avis publiés en bas de la page d'accueil.
 
    Pour publier un avis reçu par e-mail, ajouter une ligne entre les crochets,
    sur le modèle ci-dessous (sans les deux barres // du début) :

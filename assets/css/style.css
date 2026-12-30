@@ -983,7 +983,7 @@ p { margin: 0; }
 }
 .photo-tip svg { width: 26px; height: 26px; flex-shrink: 0; color: var(--honey); }
 
-/* ---------- Avis clients (page Services) ---------- */
+/* ---------- Avis clients (page d'accueil) ---------- */
 .reviews {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));

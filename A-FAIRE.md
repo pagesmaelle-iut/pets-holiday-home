@@ -11,4 +11,4 @@
 
 - Lien à envoyer aux clients : https://petsholidayhome.github.io/avis.html (page absente du menu et des moteurs de recherche).
 - Les avis arrivent par e-mail ; rien n'est publié automatiquement.
-- Pour publier un avis : l'ajouter dans `assets/js/avis.js`. La section « Avis » apparaît en bas de la page Services dès qu'il y en a un.
+- Pour publier un avis : l'ajouter dans `assets/js/avis.js`. La section « Avis » apparaît en bas de la page d'accueil dès qu'il y en a un. Quand il y en aura une dizaine : créer une page Avis dans le menu, entre Services et Photos.
