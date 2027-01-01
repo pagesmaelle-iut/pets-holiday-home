@@ -173,6 +173,7 @@ window.PHH_ES = {
   "avis.send": "Enviar mi opinión",
 
   /* ---------- Galerie de photos ---------- */
+  "gal.belle-annee-2027": "Tarjeta de felicitación «Belle année 2027 avec vous !» (¡Feliz 2027 con ustedes!): Valérie rodeada de muchos perros delante de una chimenea",
   "gal.husky": "Valérie tumbada junto a un husky de ojos azules",
   "gal.border-collie-beagle": "Un border collie y un beagle tumbados a la sombra en el jardín",
   "gal.whippet-calin": "Valérie abraza a un joven whippet durante un paseo",

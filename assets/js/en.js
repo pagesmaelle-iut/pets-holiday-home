@@ -204,6 +204,7 @@ window.PHH_EN = {
   "avis.send": "Send my review",
 
   /* ---------- Galerie de photos ---------- */
+  "gal.belle-annee-2027": "Greeting card reading “Belle année 2027 avec vous !” (Happy 2027 with you!): Valérie surrounded by many dogs in front of a fireplace",
   "gal.husky": "Valérie lying next to a blue-eyed husky",
   "gal.border-collie-beagle": "A border collie and a beagle lying in the shade in the garden",
   "gal.whippet-calin": "Valérie holding a young whippet close on a walk",
