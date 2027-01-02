@@ -1066,3 +1066,9 @@ p { margin: 0; }
 
 /* Accueil : deux photos de Valérie l'une sous l'autre */
 .about-photo { display: grid; gap: 20px; }
+
+/* ---------- Vidéos : cartes centrées, format portrait possible ---------- */
+.gallery--video { grid-template-columns: repeat(auto-fit, minmax(260px, 360px)); justify-content: center; align-items: start; }
+.gallery--video video { display: block; height: auto; object-fit: cover; }
+.gallery--video .is-portrait video { aspect-ratio: 9 / 16; }
+.gallery--video figcaption { text-align: center; }
