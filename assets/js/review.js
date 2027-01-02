@@ -18,7 +18,7 @@
       consent: "Merci de cocher la case pour autoriser la publication de votre avis.",
       sending: "Envoi en cours…",
       sent: "Merci beaucoup ! Votre avis a bien été envoyé.",
-      published: "Merci beaucoup ! Votre avis est publié sur la page Avis du site.",
+      published: "Merci beaucoup ! Votre avis est publié.",
       failed: "L'envoi n'a pas fonctionné. Merci de réessayer dans quelques minutes.",
       yes: "Oui"
     },
@@ -28,7 +28,7 @@
       consent: "Please tick the box to allow your review to be published.",
       sending: "Sending…",
       sent: "Thank you very much! Your review has been sent.",
-      published: "Thank you very much! Your review is now on the Reviews page of the site.",
+      published: "Thank you very much! Your review has been published.",
       failed: "Sending did not work. Please try again in a few minutes.",
       yes: "Yes"
     },
@@ -38,7 +38,7 @@
       consent: "Por favor, marque la casilla para autorizar la publicación de su opinión.",
       sending: "Enviando…",
       sent: "¡Muchas gracias! Su opinión se ha enviado correctamente.",
-      published: "¡Muchas gracias! Su opinión ya está publicada en la página Opiniones del sitio.",
+      published: "¡Muchas gracias! Su opinión ha sido publicada.",
       failed: "El envío no ha funcionado. Por favor, inténtelo de nuevo en unos minutos.",
       yes: "Sí"
     }
