@@ -7,7 +7,7 @@ window.PHH_WEB3FORMS_KEY = "8a5847a0-54ee-4531-81f3-2f928a2c1e4e";
 
 /* Adresse du « carnet d'avis » (Google Sheets + Apps Script, voir outils/avis-google-apps-script.txt).
    Vide : les avis arrivent seulement par e-mail et se publient à la main dans assets/js/avis.js. */
-window.PHH_AVIS_URL = "";
+window.PHH_AVIS_URL = "https://script.google.com/macros/s/AKfycbykFyNUrACuR6V62Kdcfi8KCC6GpMXec1saGbL_T9DCtpuvjpTikp6Tkgde1Q4Tb-JrCg/exec";
 
 (function () {
   "use strict";
