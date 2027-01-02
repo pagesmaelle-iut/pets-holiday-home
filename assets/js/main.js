@@ -168,7 +168,7 @@ window.PHH_AVIS_URL = "https://script.google.com/macros/s/AKfycbykFyNUrACuR6V62K
       var who = document.createElement("figcaption");
       var name = document.createElement("strong");
       name.textContent = String(r.prenom || "");
-      who.appendChild(name);
+      if (name.textContent.trim()) who.appendChild(name);
       var detail = [r.animal, r.service].filter(Boolean).join(" · ");
       if (detail) {
         var small = document.createElement("span");
@@ -177,7 +177,7 @@ window.PHH_AVIS_URL = "https://script.google.com/macros/s/AKfycbykFyNUrACuR6V62K
       }
       card.appendChild(stars);
       card.appendChild(text);
-      card.appendChild(who);
+      if (name.textContent.trim() || detail) card.appendChild(who);
       reviewsBox.appendChild(card);
     });
     if (reviewsBox.children.length) document.getElementById("reviews").hidden = false;
