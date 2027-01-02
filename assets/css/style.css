@@ -1072,3 +1072,6 @@ p { margin: 0; }
 .gallery--video video { display: block; height: auto; object-fit: cover; }
 .gallery--video .is-portrait video { aspect-ratio: 9 / 16; }
 .gallery--video figcaption { text-align: center; }
+
+/* Un élément masqué le reste, même si une autre règle lui donne un affichage */
+[hidden] { display: none !important; }

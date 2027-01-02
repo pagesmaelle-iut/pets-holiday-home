@@ -174,6 +174,11 @@ window.PHH_ES = {
 
   /* ---------- Galerie de photos ---------- */
   "videos.tele": "Noche de tele",
+  "nav.reviews": "Opiniones",
+  "meta.reviews.title": "Opiniones · Pets Holiday Home",
+  "meta.reviews.desc": "Opiniones de los clientes de Pets Holiday Home, cuidado de animales en Le Thor.",
+  "reviews.lead": "Las palabras de los dueños que me han confiado a su compañero.",
+  "reviews.empty": "Las primeras opiniones llegarán pronto.",
   "gal.belle-annee-2027": "Tarjeta de felicitación «Belle année 2027 avec vous !» (¡Feliz 2027 con ustedes!): Valérie rodeada de muchos perros delante de una chimenea",
   "gal.husky": "Valérie tumbada junto a un husky de ojos azules",
   "gal.border-collie-beagle": "Un border collie y un beagle tumbados a la sombra en el jardín",

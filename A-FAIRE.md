@@ -10,5 +10,6 @@
 # Avis clients
 
 - Lien à envoyer aux clients : https://petsholidayhome.github.io/avis.html (page absente du menu et des moteurs de recherche).
-- Les avis arrivent par e-mail ; rien n'est publié automatiquement.
-- Pour publier un avis : l'ajouter dans `assets/js/avis.js`. La section « Avis » apparaît en bas de la page d'accueil dès qu'il y en a un. Quand il y en aura une dizaine : créer une page Avis dans le menu, entre Services et Photos.
+- Les avis envoyés par ce formulaire sont publiés automatiquement sur la page Avis (`avis-clients.html`, dans le menu) ; Valérie reçoit aussi un e-mail.
+- Ils sont enregistrés dans le tableau Google Sheets « Avis Pets Holiday Home » : pour retirer ou corriger un avis, supprimer ou modifier sa ligne dans ce tableau.
+- Le programme du tableau est conservé dans `outils/avis-google-apps-script.txt` ; son adresse est en haut de `assets/js/main.js`.

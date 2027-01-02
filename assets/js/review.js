@@ -1,8 +1,8 @@
 /* Pets Holiday Home — formulaire de la page « Laisser un avis » (avis.html).
    Cette page n'est pas dans le menu : Valérie en envoie le lien à ses clients.
    Si window.PHH_AVIS_URL est renseignée (voir main.js), l'avis est enregistré dans le carnet en ligne
-   et apparaît tout de suite sur la page d'accueil ; Valérie reçoit aussi un e-mail.
-   Sinon, l'avis arrive seulement par e-mail et se publie à la main dans assets/js/avis.js. */
+   et apparaît tout de suite sur la page Avis (avis-clients.html) ; Valérie reçoit aussi un e-mail.
+   Sinon, l'avis arrive seulement par e-mail et n'est pas publié. */
 
 (function () {
   "use strict";
@@ -18,7 +18,7 @@
       consent: "Merci de cocher la case pour autoriser la publication de votre avis.",
       sending: "Envoi en cours…",
       sent: "Merci beaucoup ! Votre avis a bien été envoyé.",
-      published: "Merci beaucoup ! Votre avis est publié sur la page d'accueil.",
+      published: "Merci beaucoup ! Votre avis est publié sur la page Avis du site.",
       failed: "L'envoi n'a pas fonctionné. Merci de réessayer dans quelques minutes.",
       yes: "Oui"
     },
@@ -28,7 +28,7 @@
       consent: "Please tick the box to allow your review to be published.",
       sending: "Sending…",
       sent: "Thank you very much! Your review has been sent.",
-      published: "Thank you very much! Your review is now on the home page.",
+      published: "Thank you very much! Your review is now on the Reviews page of the site.",
       failed: "Sending did not work. Please try again in a few minutes.",
       yes: "Yes"
     },
@@ -38,7 +38,7 @@
       consent: "Por favor, marque la casilla para autorizar la publicación de su opinión.",
       sending: "Enviando…",
       sent: "¡Muchas gracias! Su opinión se ha enviado correctamente.",
-      published: "¡Muchas gracias! Su opinión ya está publicada en la página de inicio.",
+      published: "¡Muchas gracias! Su opinión ya está publicada en la página Opiniones del sitio.",
       failed: "El envío no ha funcionado. Por favor, inténtelo de nuevo en unos minutos.",
       yes: "Sí"
     }

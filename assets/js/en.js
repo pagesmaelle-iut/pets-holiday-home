@@ -205,6 +205,11 @@ window.PHH_EN = {
 
   /* ---------- Galerie de photos ---------- */
   "videos.tele": "TV night",
+  "nav.reviews": "Reviews",
+  "meta.reviews.title": "Reviews · Pets Holiday Home",
+  "meta.reviews.desc": "Reviews from clients of Pets Holiday Home, pet sitting in Le Thor.",
+  "reviews.lead": "Words from the owners who entrusted their companion to me.",
+  "reviews.empty": "The first reviews are coming soon.",
   "gal.belle-annee-2027": "Greeting card reading “Belle année 2027 avec vous !” (Happy 2027 with you!): Valérie surrounded by many dogs in front of a fireplace",
   "gal.husky": "Valérie lying next to a blue-eyed husky",
   "gal.border-collie-beagle": "A border collie and a beagle lying in the shade in the garden",

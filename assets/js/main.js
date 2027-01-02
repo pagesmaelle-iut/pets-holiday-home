@@ -6,7 +6,7 @@
 window.PHH_WEB3FORMS_KEY = "8a5847a0-54ee-4531-81f3-2f928a2c1e4e";
 
 /* Adresse du « carnet d'avis » (Google Sheets + Apps Script, voir outils/avis-google-apps-script.txt).
-   Vide : les avis arrivent seulement par e-mail et se publient à la main dans assets/js/avis.js. */
+   Vide : les avis arrivent seulement par e-mail et ne sont pas publiés. */
 window.PHH_AVIS_URL = "https://script.google.com/macros/s/AKfycbykFyNUrACuR6V62Kdcfi8KCC6GpMXec1saGbL_T9DCtpuvjpTikp6Tkgde1Q4Tb-JrCg/exec";
 
 (function () {
@@ -149,7 +149,7 @@ window.PHH_AVIS_URL = "https://script.google.com/macros/s/AKfycbykFyNUrACuR6V62K
     });
   }
 
-  /* ----- Avis clients : lus dans le carnet en ligne, plus ceux de assets/js/avis.js ----- */
+  /* ----- Avis clients : lus dans le carnet en ligne (page avis-clients.html) ----- */
   var reviewsBox = document.getElementById("reviews-list");
   function showReviews(reviews) {
     if (!reviewsBox || !reviews || !reviews.length) return;
@@ -182,15 +182,20 @@ window.PHH_AVIS_URL = "https://script.google.com/macros/s/AKfycbykFyNUrACuR6V62K
     });
     if (reviewsBox.children.length) document.getElementById("reviews").hidden = false;
   }
+  function reviewsDone() {
+    var empty = document.getElementById("reviews-empty");
+    if (empty) empty.hidden = reviewsBox.children.length > 0;
+  }
   if (reviewsBox) {
     if (window.PHH_AVIS_URL) {
       fetch(window.PHH_AVIS_URL)
         .then(function (r) { return r.json(); })
         .then(function (list) { showReviews(Array.isArray(list) ? list.slice(0, 60) : []); })
         .catch(function () {})
-        .then(function () { showReviews(window.PHH_AVIS || []); });
+        .then(function () { showReviews(window.PHH_AVIS || []); reviewsDone(); });
     } else {
       showReviews(window.PHH_AVIS || []);
+      reviewsDone();
     }
   }
 
