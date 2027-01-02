@@ -1,0 +1,53 @@
+/* Pets Holiday Home : enregistrement et lecture des avis dans ce tableau Google Sheets.
+   À coller dans Extensions > Apps Script, puis à déployer en « Application Web ». */
+
+var MAX_PAR_JOUR = 30;   // sécurité : nombre maximum d'avis acceptés par jour
+
+function feuille_() {
+  var f = SpreadsheetApp.getActiveSpreadsheet().getSheets()[0];
+  if (f.getLastRow() === 0) f.appendRow(["Date", "Prénom", "Animal", "Service", "Note", "Avis"]);
+  return f;
+}
+
+function propre_(valeur, longueur) {
+  var t = String(valeur || "").replace(/\s+/g, " ").trim().slice(0, longueur);
+  return /^[=+\-@]/.test(t) ? "'" + t : t;
+}
+
+function reponse_(objet) {
+  return ContentService.createTextOutput(JSON.stringify(objet)).setMimeType(ContentService.MimeType.JSON);
+}
+
+/* Le site lit les avis ici. */
+function doGet() {
+  var lignes = feuille_().getDataRange().getValues().slice(1);
+  var avis = [];
+  lignes.forEach(function (l) {
+    if (!String(l[5]).trim()) return;
+    avis.push({ prenom: String(l[1]), animal: String(l[2]), service: String(l[3]), note: Number(l[4]) || 5, texte: String(l[5]) });
+  });
+  return reponse_(avis.reverse());
+}
+
+/* Le formulaire du site envoie les avis ici. */
+function doPost(e) {
+  var p = (e && e.parameter) || {};
+  var texte = propre_(p.texte, 1500);
+  var note = parseInt(p.note, 10);
+  if (p.botcheck || !texte || !(note >= 1 && note <= 5)) return reponse_({ ok: false });
+
+  var verrou = LockService.getScriptLock();
+  verrou.waitLock(10000);
+  try {
+    var f = feuille_();
+    var aujourdhui = Utilities.formatDate(new Date(), "Europe/Paris", "yyyy-MM-dd");
+    var recents = f.getDataRange().getValues().slice(1).filter(function (l) {
+      return l[0] instanceof Date && Utilities.formatDate(l[0], "Europe/Paris", "yyyy-MM-dd") === aujourdhui;
+    }).length;
+    if (recents >= MAX_PAR_JOUR) return reponse_({ ok: false });
+    f.appendRow([new Date(), propre_(p.prenom, 40), propre_(p.animal, 80), propre_(p.service, 60), note, texte]);
+  } finally {
+    verrou.releaseLock();
+  }
+  return reponse_({ ok: true });
+}

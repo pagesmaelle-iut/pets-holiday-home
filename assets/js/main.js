@@ -5,6 +5,10 @@
 /* Clé du service de formulaires Web3Forms (demandes de garde et avis) */
 window.PHH_WEB3FORMS_KEY = "8a5847a0-54ee-4531-81f3-2f928a2c1e4e";
 
+/* Adresse du « carnet d'avis » (Google Sheets + Apps Script, voir outils/avis-google-apps-script.txt).
+   Vide : les avis arrivent seulement par e-mail et se publient à la main dans assets/js/avis.js. */
+window.PHH_AVIS_URL = "";
+
 (function () {
   "use strict";
 
@@ -145,11 +149,12 @@ window.PHH_WEB3FORMS_KEY = "8a5847a0-54ee-4531-81f3-2f928a2c1e4e";
     });
   }
 
-  /* ----- Avis clients : affichés à partir de assets/js/avis.js ----- */
+  /* ----- Avis clients : lus dans le carnet en ligne, plus ceux de assets/js/avis.js ----- */
   var reviewsBox = document.getElementById("reviews-list");
-  var reviews = window.PHH_AVIS || [];
-  if (reviewsBox && reviews.length) {
+  function showReviews(reviews) {
+    if (!reviewsBox || !reviews || !reviews.length) return;
     reviews.forEach(function (r) {
+      if (!r || !String(r.texte || "").trim()) return;
       var note = Math.max(1, Math.min(5, parseInt(r.note, 10) || 5));
       var card = document.createElement("figure");
       card.className = "review";
@@ -159,10 +164,10 @@ window.PHH_WEB3FORMS_KEY = "8a5847a0-54ee-4531-81f3-2f928a2c1e4e";
       stars.setAttribute("aria-label", note + " / 5");
       stars.textContent = "★★★★★".slice(0, note) + "☆☆☆☆☆".slice(0, 5 - note);
       var text = document.createElement("blockquote");
-      text.textContent = r.texte || "";
+      text.textContent = String(r.texte);
       var who = document.createElement("figcaption");
       var name = document.createElement("strong");
-      name.textContent = r.prenom || "";
+      name.textContent = String(r.prenom || "");
       who.appendChild(name);
       var detail = [r.animal, r.service].filter(Boolean).join(" · ");
       if (detail) {
@@ -175,7 +180,18 @@ window.PHH_WEB3FORMS_KEY = "8a5847a0-54ee-4531-81f3-2f928a2c1e4e";
       card.appendChild(who);
       reviewsBox.appendChild(card);
     });
-    document.getElementById("reviews").hidden = false;
+    if (reviewsBox.children.length) document.getElementById("reviews").hidden = false;
+  }
+  if (reviewsBox) {
+    if (window.PHH_AVIS_URL) {
+      fetch(window.PHH_AVIS_URL)
+        .then(function (r) { return r.json(); })
+        .then(function (list) { showReviews(Array.isArray(list) ? list.slice(0, 60) : []); })
+        .catch(function () {})
+        .then(function () { showReviews(window.PHH_AVIS || []); });
+    } else {
+      showReviews(window.PHH_AVIS || []);
+    }
   }
 
   /* ----- Année du pied de page ----- */
